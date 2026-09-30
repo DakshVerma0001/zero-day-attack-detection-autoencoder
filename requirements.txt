@@ -1,0 +1,7 @@
+# Minimum versions so the same file installs on Colab/Kaggle; exact versions used for each run
+# are recorded in results/<phase>/<dataset>/config.json.
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+pyarrow>=14
+matplotlib>=3.8

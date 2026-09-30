@@ -1,0 +1,11 @@
+class,raw,clean_train,clean_test
+Benign,1496505,1019491,436924
+DoS,171755,120229,51526
+DDoS,95144,66601,28543
+BruteForce,6933,4853,2080
+Infiltration,5521,3343,1432
+PortScan,1683,1169,501
+Botnet,736,515,221
+WebAttack,104,73,31
+Heartbleed,11,8,3
+(removed) Attempted-relabel-as-Benign,8966,0,0

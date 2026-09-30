@@ -1,0 +1,321 @@
+seed,unseen_class,check,value,passed
+0,Botnet,feature set identical across seeds,59,True
+0,Botnet,test rows duplicated in train/val,0,True
+0,Botnet,unseen-class rows in train/val,0,True
+0,Botnet,attack rows in AE train/val,0,True
+0,Botnet,rows in both train and val,0,True
+0,Botnet,scaler fitted on benign-train rows only,866567,True
+0,Botnet,test attack classes == {k},Botnet,True
+0,Botnet,model inputs finite,True,True
+0,BruteForce,feature set identical across seeds,59,True
+0,BruteForce,test rows duplicated in train/val,0,True
+0,BruteForce,unseen-class rows in train/val,0,True
+0,BruteForce,attack rows in AE train/val,0,True
+0,BruteForce,rows in both train and val,0,True
+0,BruteForce,scaler fitted on benign-train rows only,866567,True
+0,BruteForce,test attack classes == {k},BruteForce,True
+0,BruteForce,model inputs finite,True,True
+0,DDoS,feature set identical across seeds,59,True
+0,DDoS,test rows duplicated in train/val,0,True
+0,DDoS,unseen-class rows in train/val,0,True
+0,DDoS,attack rows in AE train/val,0,True
+0,DDoS,rows in both train and val,0,True
+0,DDoS,scaler fitted on benign-train rows only,866567,True
+0,DDoS,test attack classes == {k},DDoS,True
+0,DDoS,model inputs finite,True,True
+0,DoS,feature set identical across seeds,59,True
+0,DoS,test rows duplicated in train/val,0,True
+0,DoS,unseen-class rows in train/val,0,True
+0,DoS,attack rows in AE train/val,0,True
+0,DoS,rows in both train and val,0,True
+0,DoS,scaler fitted on benign-train rows only,866567,True
+0,DoS,test attack classes == {k},DoS,True
+0,DoS,model inputs finite,True,True
+0,Heartbleed,feature set identical across seeds,59,True
+0,Heartbleed,test rows duplicated in train/val,0,True
+0,Heartbleed,unseen-class rows in train/val,0,True
+0,Heartbleed,attack rows in AE train/val,0,True
+0,Heartbleed,rows in both train and val,0,True
+0,Heartbleed,scaler fitted on benign-train rows only,866567,True
+0,Heartbleed,test attack classes == {k},Heartbleed,True
+0,Heartbleed,model inputs finite,True,True
+0,Infiltration,feature set identical across seeds,59,True
+0,Infiltration,test rows duplicated in train/val,0,True
+0,Infiltration,unseen-class rows in train/val,0,True
+0,Infiltration,attack rows in AE train/val,0,True
+0,Infiltration,rows in both train and val,0,True
+0,Infiltration,scaler fitted on benign-train rows only,866567,True
+0,Infiltration,test attack classes == {k},Infiltration,True
+0,Infiltration,model inputs finite,True,True
+0,PortScan,feature set identical across seeds,59,True
+0,PortScan,test rows duplicated in train/val,0,True
+0,PortScan,unseen-class rows in train/val,0,True
+0,PortScan,attack rows in AE train/val,0,True
+0,PortScan,rows in both train and val,0,True
+0,PortScan,scaler fitted on benign-train rows only,866567,True
+0,PortScan,test attack classes == {k},PortScan,True
+0,PortScan,model inputs finite,True,True
+0,WebAttack,feature set identical across seeds,59,True
+0,WebAttack,test rows duplicated in train/val,0,True
+0,WebAttack,unseen-class rows in train/val,0,True
+0,WebAttack,attack rows in AE train/val,0,True
+0,WebAttack,rows in both train and val,0,True
+0,WebAttack,scaler fitted on benign-train rows only,866567,True
+0,WebAttack,test attack classes == {k},WebAttack,True
+0,WebAttack,model inputs finite,True,True
+1,Botnet,feature set identical across seeds,59,True
+1,Botnet,test rows duplicated in train/val,0,True
+1,Botnet,unseen-class rows in train/val,0,True
+1,Botnet,attack rows in AE train/val,0,True
+1,Botnet,rows in both train and val,0,True
+1,Botnet,scaler fitted on benign-train rows only,866567,True
+1,Botnet,test attack classes == {k},Botnet,True
+1,Botnet,model inputs finite,True,True
+1,BruteForce,feature set identical across seeds,59,True
+1,BruteForce,test rows duplicated in train/val,0,True
+1,BruteForce,unseen-class rows in train/val,0,True
+1,BruteForce,attack rows in AE train/val,0,True
+1,BruteForce,rows in both train and val,0,True
+1,BruteForce,scaler fitted on benign-train rows only,866567,True
+1,BruteForce,test attack classes == {k},BruteForce,True
+1,BruteForce,model inputs finite,True,True
+1,DDoS,feature set identical across seeds,59,True
+1,DDoS,test rows duplicated in train/val,0,True
+1,DDoS,unseen-class rows in train/val,0,True
+1,DDoS,attack rows in AE train/val,0,True
+1,DDoS,rows in both train and val,0,True
+1,DDoS,scaler fitted on benign-train rows only,866567,True
+1,DDoS,test attack classes == {k},DDoS,True
+1,DDoS,model inputs finite,True,True
+1,DoS,feature set identical across seeds,59,True
+1,DoS,test rows duplicated in train/val,0,True
+1,DoS,unseen-class rows in train/val,0,True
+1,DoS,attack rows in AE train/val,0,True
+1,DoS,rows in both train and val,0,True
+1,DoS,scaler fitted on benign-train rows only,866567,True
+1,DoS,test attack classes == {k},DoS,True
+1,DoS,model inputs finite,True,True
+1,Heartbleed,feature set identical across seeds,59,True
+1,Heartbleed,test rows duplicated in train/val,0,True
+1,Heartbleed,unseen-class rows in train/val,0,True
+1,Heartbleed,attack rows in AE train/val,0,True
+1,Heartbleed,rows in both train and val,0,True
+1,Heartbleed,scaler fitted on benign-train rows only,866567,True
+1,Heartbleed,test attack classes == {k},Heartbleed,True
+1,Heartbleed,model inputs finite,True,True
+1,Infiltration,feature set identical across seeds,59,True
+1,Infiltration,test rows duplicated in train/val,0,True
+1,Infiltration,unseen-class rows in train/val,0,True
+1,Infiltration,attack rows in AE train/val,0,True
+1,Infiltration,rows in both train and val,0,True
+1,Infiltration,scaler fitted on benign-train rows only,866567,True
+1,Infiltration,test attack classes == {k},Infiltration,True
+1,Infiltration,model inputs finite,True,True
+1,PortScan,feature set identical across seeds,59,True
+1,PortScan,test rows duplicated in train/val,0,True
+1,PortScan,unseen-class rows in train/val,0,True
+1,PortScan,attack rows in AE train/val,0,True
+1,PortScan,rows in both train and val,0,True
+1,PortScan,scaler fitted on benign-train rows only,866567,True
+1,PortScan,test attack classes == {k},PortScan,True
+1,PortScan,model inputs finite,True,True
+1,WebAttack,feature set identical across seeds,59,True
+1,WebAttack,test rows duplicated in train/val,0,True
+1,WebAttack,unseen-class rows in train/val,0,True
+1,WebAttack,attack rows in AE train/val,0,True
+1,WebAttack,rows in both train and val,0,True
+1,WebAttack,scaler fitted on benign-train rows only,866567,True
+1,WebAttack,test attack classes == {k},WebAttack,True
+1,WebAttack,model inputs finite,True,True
+2,Botnet,feature set identical across seeds,59,True
+2,Botnet,test rows duplicated in train/val,0,True
+2,Botnet,unseen-class rows in train/val,0,True
+2,Botnet,attack rows in AE train/val,0,True
+2,Botnet,rows in both train and val,0,True
+2,Botnet,scaler fitted on benign-train rows only,866567,True
+2,Botnet,test attack classes == {k},Botnet,True
+2,Botnet,model inputs finite,True,True
+2,BruteForce,feature set identical across seeds,59,True
+2,BruteForce,test rows duplicated in train/val,0,True
+2,BruteForce,unseen-class rows in train/val,0,True
+2,BruteForce,attack rows in AE train/val,0,True
+2,BruteForce,rows in both train and val,0,True
+2,BruteForce,scaler fitted on benign-train rows only,866567,True
+2,BruteForce,test attack classes == {k},BruteForce,True
+2,BruteForce,model inputs finite,True,True
+2,DDoS,feature set identical across seeds,59,True
+2,DDoS,test rows duplicated in train/val,0,True
+2,DDoS,unseen-class rows in train/val,0,True
+2,DDoS,attack rows in AE train/val,0,True
+2,DDoS,rows in both train and val,0,True
+2,DDoS,scaler fitted on benign-train rows only,866567,True
+2,DDoS,test attack classes == {k},DDoS,True
+2,DDoS,model inputs finite,True,True
+2,DoS,feature set identical across seeds,59,True
+2,DoS,test rows duplicated in train/val,0,True
+2,DoS,unseen-class rows in train/val,0,True
+2,DoS,attack rows in AE train/val,0,True
+2,DoS,rows in both train and val,0,True
+2,DoS,scaler fitted on benign-train rows only,866567,True
+2,DoS,test attack classes == {k},DoS,True
+2,DoS,model inputs finite,True,True
+2,Heartbleed,feature set identical across seeds,59,True
+2,Heartbleed,test rows duplicated in train/val,0,True
+2,Heartbleed,unseen-class rows in train/val,0,True
+2,Heartbleed,attack rows in AE train/val,0,True
+2,Heartbleed,rows in both train and val,0,True
+2,Heartbleed,scaler fitted on benign-train rows only,866567,True
+2,Heartbleed,test attack classes == {k},Heartbleed,True
+2,Heartbleed,model inputs finite,True,True
+2,Infiltration,feature set identical across seeds,59,True
+2,Infiltration,test rows duplicated in train/val,0,True
+2,Infiltration,unseen-class rows in train/val,0,True
+2,Infiltration,attack rows in AE train/val,0,True
+2,Infiltration,rows in both train and val,0,True
+2,Infiltration,scaler fitted on benign-train rows only,866567,True
+2,Infiltration,test attack classes == {k},Infiltration,True
+2,Infiltration,model inputs finite,True,True
+2,PortScan,feature set identical across seeds,59,True
+2,PortScan,test rows duplicated in train/val,0,True
+2,PortScan,unseen-class rows in train/val,0,True
+2,PortScan,attack rows in AE train/val,0,True
+2,PortScan,rows in both train and val,0,True
+2,PortScan,scaler fitted on benign-train rows only,866567,True
+2,PortScan,test attack classes == {k},PortScan,True
+2,PortScan,model inputs finite,True,True
+2,WebAttack,feature set identical across seeds,59,True
+2,WebAttack,test rows duplicated in train/val,0,True
+2,WebAttack,unseen-class rows in train/val,0,True
+2,WebAttack,attack rows in AE train/val,0,True
+2,WebAttack,rows in both train and val,0,True
+2,WebAttack,scaler fitted on benign-train rows only,866567,True
+2,WebAttack,test attack classes == {k},WebAttack,True
+2,WebAttack,model inputs finite,True,True
+3,Botnet,feature set identical across seeds,59,True
+3,Botnet,test rows duplicated in train/val,0,True
+3,Botnet,unseen-class rows in train/val,0,True
+3,Botnet,attack rows in AE train/val,0,True
+3,Botnet,rows in both train and val,0,True
+3,Botnet,scaler fitted on benign-train rows only,866567,True
+3,Botnet,test attack classes == {k},Botnet,True
+3,Botnet,model inputs finite,True,True
+3,BruteForce,feature set identical across seeds,59,True
+3,BruteForce,test rows duplicated in train/val,0,True
+3,BruteForce,unseen-class rows in train/val,0,True
+3,BruteForce,attack rows in AE train/val,0,True
+3,BruteForce,rows in both train and val,0,True
+3,BruteForce,scaler fitted on benign-train rows only,866567,True
+3,BruteForce,test attack classes == {k},BruteForce,True
+3,BruteForce,model inputs finite,True,True
+3,DDoS,feature set identical across seeds,59,True
+3,DDoS,test rows duplicated in train/val,0,True
+3,DDoS,unseen-class rows in train/val,0,True
+3,DDoS,attack rows in AE train/val,0,True
+3,DDoS,rows in both train and val,0,True
+3,DDoS,scaler fitted on benign-train rows only,866567,True
+3,DDoS,test attack classes == {k},DDoS,True
+3,DDoS,model inputs finite,True,True
+3,DoS,feature set identical across seeds,59,True
+3,DoS,test rows duplicated in train/val,0,True
+3,DoS,unseen-class rows in train/val,0,True
+3,DoS,attack rows in AE train/val,0,True
+3,DoS,rows in both train and val,0,True
+3,DoS,scaler fitted on benign-train rows only,866567,True
+3,DoS,test attack classes == {k},DoS,True
+3,DoS,model inputs finite,True,True
+3,Heartbleed,feature set identical across seeds,59,True
+3,Heartbleed,test rows duplicated in train/val,0,True
+3,Heartbleed,unseen-class rows in train/val,0,True
+3,Heartbleed,attack rows in AE train/val,0,True
+3,Heartbleed,rows in both train and val,0,True
+3,Heartbleed,scaler fitted on benign-train rows only,866567,True
+3,Heartbleed,test attack classes == {k},Heartbleed,True
+3,Heartbleed,model inputs finite,True,True
+3,Infiltration,feature set identical across seeds,59,True
+3,Infiltration,test rows duplicated in train/val,0,True
+3,Infiltration,unseen-class rows in train/val,0,True
+3,Infiltration,attack rows in AE train/val,0,True
+3,Infiltration,rows in both train and val,0,True
+3,Infiltration,scaler fitted on benign-train rows only,866567,True
+3,Infiltration,test attack classes == {k},Infiltration,True
+3,Infiltration,model inputs finite,True,True
+3,PortScan,feature set identical across seeds,59,True
+3,PortScan,test rows duplicated in train/val,0,True
+3,PortScan,unseen-class rows in train/val,0,True
+3,PortScan,attack rows in AE train/val,0,True
+3,PortScan,rows in both train and val,0,True
+3,PortScan,scaler fitted on benign-train rows only,866567,True
+3,PortScan,test attack classes == {k},PortScan,True
+3,PortScan,model inputs finite,True,True
+3,WebAttack,feature set identical across seeds,59,True
+3,WebAttack,test rows duplicated in train/val,0,True
+3,WebAttack,unseen-class rows in train/val,0,True
+3,WebAttack,attack rows in AE train/val,0,True
+3,WebAttack,rows in both train and val,0,True
+3,WebAttack,scaler fitted on benign-train rows only,866567,True
+3,WebAttack,test attack classes == {k},WebAttack,True
+3,WebAttack,model inputs finite,True,True
+4,Botnet,feature set identical across seeds,59,True
+4,Botnet,test rows duplicated in train/val,0,True
+4,Botnet,unseen-class rows in train/val,0,True
+4,Botnet,attack rows in AE train/val,0,True
+4,Botnet,rows in both train and val,0,True
+4,Botnet,scaler fitted on benign-train rows only,866567,True
+4,Botnet,test attack classes == {k},Botnet,True
+4,Botnet,model inputs finite,True,True
+4,BruteForce,feature set identical across seeds,59,True
+4,BruteForce,test rows duplicated in train/val,0,True
+4,BruteForce,unseen-class rows in train/val,0,True
+4,BruteForce,attack rows in AE train/val,0,True
+4,BruteForce,rows in both train and val,0,True
+4,BruteForce,scaler fitted on benign-train rows only,866567,True
+4,BruteForce,test attack classes == {k},BruteForce,True
+4,BruteForce,model inputs finite,True,True
+4,DDoS,feature set identical across seeds,59,True
+4,DDoS,test rows duplicated in train/val,0,True
+4,DDoS,unseen-class rows in train/val,0,True
+4,DDoS,attack rows in AE train/val,0,True
+4,DDoS,rows in both train and val,0,True
+4,DDoS,scaler fitted on benign-train rows only,866567,True
+4,DDoS,test attack classes == {k},DDoS,True
+4,DDoS,model inputs finite,True,True
+4,DoS,feature set identical across seeds,59,True
+4,DoS,test rows duplicated in train/val,0,True
+4,DoS,unseen-class rows in train/val,0,True
+4,DoS,attack rows in AE train/val,0,True
+4,DoS,rows in both train and val,0,True
+4,DoS,scaler fitted on benign-train rows only,866567,True
+4,DoS,test attack classes == {k},DoS,True
+4,DoS,model inputs finite,True,True
+4,Heartbleed,feature set identical across seeds,59,True
+4,Heartbleed,test rows duplicated in train/val,0,True
+4,Heartbleed,unseen-class rows in train/val,0,True
+4,Heartbleed,attack rows in AE train/val,0,True
+4,Heartbleed,rows in both train and val,0,True
+4,Heartbleed,scaler fitted on benign-train rows only,866567,True
+4,Heartbleed,test attack classes == {k},Heartbleed,True
+4,Heartbleed,model inputs finite,True,True
+4,Infiltration,feature set identical across seeds,59,True
+4,Infiltration,test rows duplicated in train/val,0,True
+4,Infiltration,unseen-class rows in train/val,0,True
+4,Infiltration,attack rows in AE train/val,0,True
+4,Infiltration,rows in both train and val,0,True
+4,Infiltration,scaler fitted on benign-train rows only,866567,True
+4,Infiltration,test attack classes == {k},Infiltration,True
+4,Infiltration,model inputs finite,True,True
+4,PortScan,feature set identical across seeds,59,True
+4,PortScan,test rows duplicated in train/val,0,True
+4,PortScan,unseen-class rows in train/val,0,True
+4,PortScan,attack rows in AE train/val,0,True
+4,PortScan,rows in both train and val,0,True
+4,PortScan,scaler fitted on benign-train rows only,866567,True
+4,PortScan,test attack classes == {k},PortScan,True
+4,PortScan,model inputs finite,True,True
+4,WebAttack,feature set identical across seeds,59,True
+4,WebAttack,test rows duplicated in train/val,0,True
+4,WebAttack,unseen-class rows in train/val,0,True
+4,WebAttack,attack rows in AE train/val,0,True
+4,WebAttack,rows in both train and val,0,True
+4,WebAttack,scaler fitted on benign-train rows only,866567,True
+4,WebAttack,test attack classes == {k},WebAttack,True
+4,WebAttack,model inputs finite,True,True

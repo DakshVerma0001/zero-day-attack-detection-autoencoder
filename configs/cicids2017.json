@@ -1,0 +1,19 @@
+{
+  "dataset": "cicids2017",
+  "raw_dir": "dataset/CICIDS2017_corrected",
+  "label_col": "family",
+  "benign_label": "Benign",
+  "drop_cols": ["Avg Fwd Segment Size", "Avg Bwd Segment Size", "Avg Packet Size"],
+  "categorical_cols": ["Protocol"],
+  "shortcut_cols": ["Init Fwd Win Bytes", "Init Bwd Win Bytes", "Fwd Seg Size Min"],
+  "drop_shortcuts": true,
+  "seeds": [0, 1, 2, 3, 4],
+  "val_frac": 0.15,
+  "test_frac": 0.30,
+  "split_seed": 2017,
+  "unseen_from_all_sources": true,
+  "corr_threshold": 0.98,
+  "max_categories": 20,
+  "min_category_freq": 0.001,
+  "clip_value": 10.0
+}

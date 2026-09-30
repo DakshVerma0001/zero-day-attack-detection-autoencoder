@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Leave-one-attack-class-out folds (seed 0; sizes are identical across seeds).}
+\label{tab:unsw_nb15_folds}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Unseen class & AE train & AE val & Known attacks (train) & Test benign & Test unseen \\
+\midrule
+Analysis & 43,912 & 7,749 & 41,416 & 33,754 & 58 \\
+Backdoor & 43,912 & 7,749 & 41,403 & 33,754 & 60 \\
+DoS & 43,912 & 7,749 & 39,310 & 33,754 & 1,209 \\
+Exploits & 43,912 & 7,749 & 25,311 & 33,754 & 7,320 \\
+Fuzzers & 43,912 & 7,749 & 29,337 & 33,754 & 4,328 \\
+Generic & 43,912 & 7,749 & 38,451 & 33,754 & 3,381 \\
+Reconnaissance & 43,912 & 7,749 & 36,469 & 33,754 & 2,219 \\
+Shellcode & 43,912 & 7,749 & 40,852 & 33,754 & 365 \\
+Worms & 43,912 & 7,749 & 41,675 & 33,754 & 43 \\
+\bottomrule
+\end{tabular}
+\end{table}

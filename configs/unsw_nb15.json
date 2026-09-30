@@ -1,0 +1,18 @@
+{
+  "dataset": "unsw_nb15",
+  "raw_dir": "dataset/UNSW_NB15",
+  "train_file_candidates": ["UNSW_NB15_training-set.csv", "UNSW_NB15_testing-set.csv"],
+  "label_col": "attack_cat",
+  "benign_label": "Normal",
+  "drop_cols": ["id", "stcpb", "dtcpb"],
+  "categorical_cols": ["proto", "service", "state"],
+  "binary_label_col": "label",
+  "shortcut_cols": ["sttl", "dttl", "ct_state_ttl"],
+  "drop_shortcuts": true,
+  "seeds": [0, 1, 2, 3, 4],
+  "val_frac": 0.15,
+  "corr_threshold": 0.98,
+  "max_categories": 20,
+  "min_category_freq": 0.001,
+  "clip_value": 10.0
+}

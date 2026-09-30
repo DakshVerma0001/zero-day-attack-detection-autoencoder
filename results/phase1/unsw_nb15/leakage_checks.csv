@@ -1,0 +1,361 @@
+seed,unseen_class,check,value,passed
+0,Analysis,feature set identical across seeds,52,True
+0,Analysis,test rows duplicated in train/val,0,True
+0,Analysis,unseen-class rows in train/val,0,True
+0,Analysis,attack rows in AE train/val,0,True
+0,Analysis,rows in both train and val,0,True
+0,Analysis,scaler fitted on benign-train rows only,43912,True
+0,Analysis,test attack classes == {k},Analysis,True
+0,Analysis,model inputs finite,True,True
+0,Backdoor,feature set identical across seeds,52,True
+0,Backdoor,test rows duplicated in train/val,0,True
+0,Backdoor,unseen-class rows in train/val,0,True
+0,Backdoor,attack rows in AE train/val,0,True
+0,Backdoor,rows in both train and val,0,True
+0,Backdoor,scaler fitted on benign-train rows only,43912,True
+0,Backdoor,test attack classes == {k},Backdoor,True
+0,Backdoor,model inputs finite,True,True
+0,DoS,feature set identical across seeds,52,True
+0,DoS,test rows duplicated in train/val,0,True
+0,DoS,unseen-class rows in train/val,0,True
+0,DoS,attack rows in AE train/val,0,True
+0,DoS,rows in both train and val,0,True
+0,DoS,scaler fitted on benign-train rows only,43912,True
+0,DoS,test attack classes == {k},DoS,True
+0,DoS,model inputs finite,True,True
+0,Exploits,feature set identical across seeds,52,True
+0,Exploits,test rows duplicated in train/val,0,True
+0,Exploits,unseen-class rows in train/val,0,True
+0,Exploits,attack rows in AE train/val,0,True
+0,Exploits,rows in both train and val,0,True
+0,Exploits,scaler fitted on benign-train rows only,43912,True
+0,Exploits,test attack classes == {k},Exploits,True
+0,Exploits,model inputs finite,True,True
+0,Fuzzers,feature set identical across seeds,52,True
+0,Fuzzers,test rows duplicated in train/val,0,True
+0,Fuzzers,unseen-class rows in train/val,0,True
+0,Fuzzers,attack rows in AE train/val,0,True
+0,Fuzzers,rows in both train and val,0,True
+0,Fuzzers,scaler fitted on benign-train rows only,43912,True
+0,Fuzzers,test attack classes == {k},Fuzzers,True
+0,Fuzzers,model inputs finite,True,True
+0,Generic,feature set identical across seeds,52,True
+0,Generic,test rows duplicated in train/val,0,True
+0,Generic,unseen-class rows in train/val,0,True
+0,Generic,attack rows in AE train/val,0,True
+0,Generic,rows in both train and val,0,True
+0,Generic,scaler fitted on benign-train rows only,43912,True
+0,Generic,test attack classes == {k},Generic,True
+0,Generic,model inputs finite,True,True
+0,Reconnaissance,feature set identical across seeds,52,True
+0,Reconnaissance,test rows duplicated in train/val,0,True
+0,Reconnaissance,unseen-class rows in train/val,0,True
+0,Reconnaissance,attack rows in AE train/val,0,True
+0,Reconnaissance,rows in both train and val,0,True
+0,Reconnaissance,scaler fitted on benign-train rows only,43912,True
+0,Reconnaissance,test attack classes == {k},Reconnaissance,True
+0,Reconnaissance,model inputs finite,True,True
+0,Shellcode,feature set identical across seeds,52,True
+0,Shellcode,test rows duplicated in train/val,0,True
+0,Shellcode,unseen-class rows in train/val,0,True
+0,Shellcode,attack rows in AE train/val,0,True
+0,Shellcode,rows in both train and val,0,True
+0,Shellcode,scaler fitted on benign-train rows only,43912,True
+0,Shellcode,test attack classes == {k},Shellcode,True
+0,Shellcode,model inputs finite,True,True
+0,Worms,feature set identical across seeds,52,True
+0,Worms,test rows duplicated in train/val,0,True
+0,Worms,unseen-class rows in train/val,0,True
+0,Worms,attack rows in AE train/val,0,True
+0,Worms,rows in both train and val,0,True
+0,Worms,scaler fitted on benign-train rows only,43912,True
+0,Worms,test attack classes == {k},Worms,True
+0,Worms,model inputs finite,True,True
+1,Analysis,feature set identical across seeds,52,True
+1,Analysis,test rows duplicated in train/val,0,True
+1,Analysis,unseen-class rows in train/val,0,True
+1,Analysis,attack rows in AE train/val,0,True
+1,Analysis,rows in both train and val,0,True
+1,Analysis,scaler fitted on benign-train rows only,43912,True
+1,Analysis,test attack classes == {k},Analysis,True
+1,Analysis,model inputs finite,True,True
+1,Backdoor,feature set identical across seeds,52,True
+1,Backdoor,test rows duplicated in train/val,0,True
+1,Backdoor,unseen-class rows in train/val,0,True
+1,Backdoor,attack rows in AE train/val,0,True
+1,Backdoor,rows in both train and val,0,True
+1,Backdoor,scaler fitted on benign-train rows only,43912,True
+1,Backdoor,test attack classes == {k},Backdoor,True
+1,Backdoor,model inputs finite,True,True
+1,DoS,feature set identical across seeds,52,True
+1,DoS,test rows duplicated in train/val,0,True
+1,DoS,unseen-class rows in train/val,0,True
+1,DoS,attack rows in AE train/val,0,True
+1,DoS,rows in both train and val,0,True
+1,DoS,scaler fitted on benign-train rows only,43912,True
+1,DoS,test attack classes == {k},DoS,True
+1,DoS,model inputs finite,True,True
+1,Exploits,feature set identical across seeds,52,True
+1,Exploits,test rows duplicated in train/val,0,True
+1,Exploits,unseen-class rows in train/val,0,True
+1,Exploits,attack rows in AE train/val,0,True
+1,Exploits,rows in both train and val,0,True
+1,Exploits,scaler fitted on benign-train rows only,43912,True
+1,Exploits,test attack classes == {k},Exploits,True
+1,Exploits,model inputs finite,True,True
+1,Fuzzers,feature set identical across seeds,52,True
+1,Fuzzers,test rows duplicated in train/val,0,True
+1,Fuzzers,unseen-class rows in train/val,0,True
+1,Fuzzers,attack rows in AE train/val,0,True
+1,Fuzzers,rows in both train and val,0,True
+1,Fuzzers,scaler fitted on benign-train rows only,43912,True
+1,Fuzzers,test attack classes == {k},Fuzzers,True
+1,Fuzzers,model inputs finite,True,True
+1,Generic,feature set identical across seeds,52,True
+1,Generic,test rows duplicated in train/val,0,True
+1,Generic,unseen-class rows in train/val,0,True
+1,Generic,attack rows in AE train/val,0,True
+1,Generic,rows in both train and val,0,True
+1,Generic,scaler fitted on benign-train rows only,43912,True
+1,Generic,test attack classes == {k},Generic,True
+1,Generic,model inputs finite,True,True
+1,Reconnaissance,feature set identical across seeds,52,True
+1,Reconnaissance,test rows duplicated in train/val,0,True
+1,Reconnaissance,unseen-class rows in train/val,0,True
+1,Reconnaissance,attack rows in AE train/val,0,True
+1,Reconnaissance,rows in both train and val,0,True
+1,Reconnaissance,scaler fitted on benign-train rows only,43912,True
+1,Reconnaissance,test attack classes == {k},Reconnaissance,True
+1,Reconnaissance,model inputs finite,True,True
+1,Shellcode,feature set identical across seeds,52,True
+1,Shellcode,test rows duplicated in train/val,0,True
+1,Shellcode,unseen-class rows in train/val,0,True
+1,Shellcode,attack rows in AE train/val,0,True
+1,Shellcode,rows in both train and val,0,True
+1,Shellcode,scaler fitted on benign-train rows only,43912,True
+1,Shellcode,test attack classes == {k},Shellcode,True
+1,Shellcode,model inputs finite,True,True
+1,Worms,feature set identical across seeds,52,True
+1,Worms,test rows duplicated in train/val,0,True
+1,Worms,unseen-class rows in train/val,0,True
+1,Worms,attack rows in AE train/val,0,True
+1,Worms,rows in both train and val,0,True
+1,Worms,scaler fitted on benign-train rows only,43912,True
+1,Worms,test attack classes == {k},Worms,True
+1,Worms,model inputs finite,True,True
+2,Analysis,feature set identical across seeds,52,True
+2,Analysis,test rows duplicated in train/val,0,True
+2,Analysis,unseen-class rows in train/val,0,True
+2,Analysis,attack rows in AE train/val,0,True
+2,Analysis,rows in both train and val,0,True
+2,Analysis,scaler fitted on benign-train rows only,43912,True
+2,Analysis,test attack classes == {k},Analysis,True
+2,Analysis,model inputs finite,True,True
+2,Backdoor,feature set identical across seeds,52,True
+2,Backdoor,test rows duplicated in train/val,0,True
+2,Backdoor,unseen-class rows in train/val,0,True
+2,Backdoor,attack rows in AE train/val,0,True
+2,Backdoor,rows in both train and val,0,True
+2,Backdoor,scaler fitted on benign-train rows only,43912,True
+2,Backdoor,test attack classes == {k},Backdoor,True
+2,Backdoor,model inputs finite,True,True
+2,DoS,feature set identical across seeds,52,True
+2,DoS,test rows duplicated in train/val,0,True
+2,DoS,unseen-class rows in train/val,0,True
+2,DoS,attack rows in AE train/val,0,True
+2,DoS,rows in both train and val,0,True
+2,DoS,scaler fitted on benign-train rows only,43912,True
+2,DoS,test attack classes == {k},DoS,True
+2,DoS,model inputs finite,True,True
+2,Exploits,feature set identical across seeds,52,True
+2,Exploits,test rows duplicated in train/val,0,True
+2,Exploits,unseen-class rows in train/val,0,True
+2,Exploits,attack rows in AE train/val,0,True
+2,Exploits,rows in both train and val,0,True
+2,Exploits,scaler fitted on benign-train rows only,43912,True
+2,Exploits,test attack classes == {k},Exploits,True
+2,Exploits,model inputs finite,True,True
+2,Fuzzers,feature set identical across seeds,52,True
+2,Fuzzers,test rows duplicated in train/val,0,True
+2,Fuzzers,unseen-class rows in train/val,0,True
+2,Fuzzers,attack rows in AE train/val,0,True
+2,Fuzzers,rows in both train and val,0,True
+2,Fuzzers,scaler fitted on benign-train rows only,43912,True
+2,Fuzzers,test attack classes == {k},Fuzzers,True
+2,Fuzzers,model inputs finite,True,True
+2,Generic,feature set identical across seeds,52,True
+2,Generic,test rows duplicated in train/val,0,True
+2,Generic,unseen-class rows in train/val,0,True
+2,Generic,attack rows in AE train/val,0,True
+2,Generic,rows in both train and val,0,True
+2,Generic,scaler fitted on benign-train rows only,43912,True
+2,Generic,test attack classes == {k},Generic,True
+2,Generic,model inputs finite,True,True
+2,Reconnaissance,feature set identical across seeds,52,True
+2,Reconnaissance,test rows duplicated in train/val,0,True
+2,Reconnaissance,unseen-class rows in train/val,0,True
+2,Reconnaissance,attack rows in AE train/val,0,True
+2,Reconnaissance,rows in both train and val,0,True
+2,Reconnaissance,scaler fitted on benign-train rows only,43912,True
+2,Reconnaissance,test attack classes == {k},Reconnaissance,True
+2,Reconnaissance,model inputs finite,True,True
+2,Shellcode,feature set identical across seeds,52,True
+2,Shellcode,test rows duplicated in train/val,0,True
+2,Shellcode,unseen-class rows in train/val,0,True
+2,Shellcode,attack rows in AE train/val,0,True
+2,Shellcode,rows in both train and val,0,True
+2,Shellcode,scaler fitted on benign-train rows only,43912,True
+2,Shellcode,test attack classes == {k},Shellcode,True
+2,Shellcode,model inputs finite,True,True
+2,Worms,feature set identical across seeds,52,True
+2,Worms,test rows duplicated in train/val,0,True
+2,Worms,unseen-class rows in train/val,0,True
+2,Worms,attack rows in AE train/val,0,True
+2,Worms,rows in both train and val,0,True
+2,Worms,scaler fitted on benign-train rows only,43912,True
+2,Worms,test attack classes == {k},Worms,True
+2,Worms,model inputs finite,True,True
+3,Analysis,feature set identical across seeds,52,True
+3,Analysis,test rows duplicated in train/val,0,True
+3,Analysis,unseen-class rows in train/val,0,True
+3,Analysis,attack rows in AE train/val,0,True
+3,Analysis,rows in both train and val,0,True
+3,Analysis,scaler fitted on benign-train rows only,43912,True
+3,Analysis,test attack classes == {k},Analysis,True
+3,Analysis,model inputs finite,True,True
+3,Backdoor,feature set identical across seeds,52,True
+3,Backdoor,test rows duplicated in train/val,0,True
+3,Backdoor,unseen-class rows in train/val,0,True
+3,Backdoor,attack rows in AE train/val,0,True
+3,Backdoor,rows in both train and val,0,True
+3,Backdoor,scaler fitted on benign-train rows only,43912,True
+3,Backdoor,test attack classes == {k},Backdoor,True
+3,Backdoor,model inputs finite,True,True
+3,DoS,feature set identical across seeds,52,True
+3,DoS,test rows duplicated in train/val,0,True
+3,DoS,unseen-class rows in train/val,0,True
+3,DoS,attack rows in AE train/val,0,True
+3,DoS,rows in both train and val,0,True
+3,DoS,scaler fitted on benign-train rows only,43912,True
+3,DoS,test attack classes == {k},DoS,True
+3,DoS,model inputs finite,True,True
+3,Exploits,feature set identical across seeds,52,True
+3,Exploits,test rows duplicated in train/val,0,True
+3,Exploits,unseen-class rows in train/val,0,True
+3,Exploits,attack rows in AE train/val,0,True
+3,Exploits,rows in both train and val,0,True
+3,Exploits,scaler fitted on benign-train rows only,43912,True
+3,Exploits,test attack classes == {k},Exploits,True
+3,Exploits,model inputs finite,True,True
+3,Fuzzers,feature set identical across seeds,52,True
+3,Fuzzers,test rows duplicated in train/val,0,True
+3,Fuzzers,unseen-class rows in train/val,0,True
+3,Fuzzers,attack rows in AE train/val,0,True
+3,Fuzzers,rows in both train and val,0,True
+3,Fuzzers,scaler fitted on benign-train rows only,43912,True
+3,Fuzzers,test attack classes == {k},Fuzzers,True
+3,Fuzzers,model inputs finite,True,True
+3,Generic,feature set identical across seeds,52,True
+3,Generic,test rows duplicated in train/val,0,True
+3,Generic,unseen-class rows in train/val,0,True
+3,Generic,attack rows in AE train/val,0,True
+3,Generic,rows in both train and val,0,True
+3,Generic,scaler fitted on benign-train rows only,43912,True
+3,Generic,test attack classes == {k},Generic,True
+3,Generic,model inputs finite,True,True
+3,Reconnaissance,feature set identical across seeds,52,True
+3,Reconnaissance,test rows duplicated in train/val,0,True
+3,Reconnaissance,unseen-class rows in train/val,0,True
+3,Reconnaissance,attack rows in AE train/val,0,True
+3,Reconnaissance,rows in both train and val,0,True
+3,Reconnaissance,scaler fitted on benign-train rows only,43912,True
+3,Reconnaissance,test attack classes == {k},Reconnaissance,True
+3,Reconnaissance,model inputs finite,True,True
+3,Shellcode,feature set identical across seeds,52,True
+3,Shellcode,test rows duplicated in train/val,0,True
+3,Shellcode,unseen-class rows in train/val,0,True
+3,Shellcode,attack rows in AE train/val,0,True
+3,Shellcode,rows in both train and val,0,True
+3,Shellcode,scaler fitted on benign-train rows only,43912,True
+3,Shellcode,test attack classes == {k},Shellcode,True
+3,Shellcode,model inputs finite,True,True
+3,Worms,feature set identical across seeds,52,True
+3,Worms,test rows duplicated in train/val,0,True
+3,Worms,unseen-class rows in train/val,0,True
+3,Worms,attack rows in AE train/val,0,True
+3,Worms,rows in both train and val,0,True
+3,Worms,scaler fitted on benign-train rows only,43912,True
+3,Worms,test attack classes == {k},Worms,True
+3,Worms,model inputs finite,True,True
+4,Analysis,feature set identical across seeds,52,True
+4,Analysis,test rows duplicated in train/val,0,True
+4,Analysis,unseen-class rows in train/val,0,True
+4,Analysis,attack rows in AE train/val,0,True
+4,Analysis,rows in both train and val,0,True
+4,Analysis,scaler fitted on benign-train rows only,43912,True
+4,Analysis,test attack classes == {k},Analysis,True
+4,Analysis,model inputs finite,True,True
+4,Backdoor,feature set identical across seeds,52,True
+4,Backdoor,test rows duplicated in train/val,0,True
+4,Backdoor,unseen-class rows in train/val,0,True
+4,Backdoor,attack rows in AE train/val,0,True
+4,Backdoor,rows in both train and val,0,True
+4,Backdoor,scaler fitted on benign-train rows only,43912,True
+4,Backdoor,test attack classes == {k},Backdoor,True
+4,Backdoor,model inputs finite,True,True
+4,DoS,feature set identical across seeds,52,True
+4,DoS,test rows duplicated in train/val,0,True
+4,DoS,unseen-class rows in train/val,0,True
+4,DoS,attack rows in AE train/val,0,True
+4,DoS,rows in both train and val,0,True
+4,DoS,scaler fitted on benign-train rows only,43912,True
+4,DoS,test attack classes == {k},DoS,True
+4,DoS,model inputs finite,True,True
+4,Exploits,feature set identical across seeds,52,True
+4,Exploits,test rows duplicated in train/val,0,True
+4,Exploits,unseen-class rows in train/val,0,True
+4,Exploits,attack rows in AE train/val,0,True
+4,Exploits,rows in both train and val,0,True
+4,Exploits,scaler fitted on benign-train rows only,43912,True
+4,Exploits,test attack classes == {k},Exploits,True
+4,Exploits,model inputs finite,True,True
+4,Fuzzers,feature set identical across seeds,52,True
+4,Fuzzers,test rows duplicated in train/val,0,True
+4,Fuzzers,unseen-class rows in train/val,0,True
+4,Fuzzers,attack rows in AE train/val,0,True
+4,Fuzzers,rows in both train and val,0,True
+4,Fuzzers,scaler fitted on benign-train rows only,43912,True
+4,Fuzzers,test attack classes == {k},Fuzzers,True
+4,Fuzzers,model inputs finite,True,True
+4,Generic,feature set identical across seeds,52,True
+4,Generic,test rows duplicated in train/val,0,True
+4,Generic,unseen-class rows in train/val,0,True
+4,Generic,attack rows in AE train/val,0,True
+4,Generic,rows in both train and val,0,True
+4,Generic,scaler fitted on benign-train rows only,43912,True
+4,Generic,test attack classes == {k},Generic,True
+4,Generic,model inputs finite,True,True
+4,Reconnaissance,feature set identical across seeds,52,True
+4,Reconnaissance,test rows duplicated in train/val,0,True
+4,Reconnaissance,unseen-class rows in train/val,0,True
+4,Reconnaissance,attack rows in AE train/val,0,True
+4,Reconnaissance,rows in both train and val,0,True
+4,Reconnaissance,scaler fitted on benign-train rows only,43912,True
+4,Reconnaissance,test attack classes == {k},Reconnaissance,True
+4,Reconnaissance,model inputs finite,True,True
+4,Shellcode,feature set identical across seeds,52,True
+4,Shellcode,test rows duplicated in train/val,0,True
+4,Shellcode,unseen-class rows in train/val,0,True
+4,Shellcode,attack rows in AE train/val,0,True
+4,Shellcode,rows in both train and val,0,True
+4,Shellcode,scaler fitted on benign-train rows only,43912,True
+4,Shellcode,test attack classes == {k},Shellcode,True
+4,Shellcode,model inputs finite,True,True
+4,Worms,feature set identical across seeds,52,True
+4,Worms,test rows duplicated in train/val,0,True
+4,Worms,unseen-class rows in train/val,0,True
+4,Worms,attack rows in AE train/val,0,True
+4,Worms,rows in both train and val,0,True
+4,Worms,scaler fitted on benign-train rows only,43912,True
+4,Worms,test attack classes == {k},Worms,True
+4,Worms,model inputs finite,True,True

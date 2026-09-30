@@ -1,0 +1,6 @@
+seed,n_model_features,n_numeric_kept,pruned_correlated
+0,52,33,ct_ftp_cmd
+1,52,33,ct_ftp_cmd
+2,52,33,ct_ftp_cmd
+3,52,33,ct_ftp_cmd
+4,52,33,ct_ftp_cmd

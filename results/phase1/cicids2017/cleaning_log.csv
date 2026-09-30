@@ -1,0 +1,9 @@
+part,step,rows_before,rows_after,removed,relabelled
+all,load,1787358,1787358,0,
+all,drop_attempted_attacks,1787358,1778392,8966,
+all,drop_nan_inf,1778392,1778392,0,
+all,drop_benign_attack_conflicts,1778392,1776898,1494,
+all,resolve_attack_class_conflicts,1776898,1776898,0,11.0
+all,drop_duplicates,1776898,1737543,39355,
+train,stratified_split,1737543,1216282,521261,
+test,stratified_split,1737543,521261,1216282,

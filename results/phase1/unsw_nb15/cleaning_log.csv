@@ -1,0 +1,12 @@
+part,step,rows_before,rows_after,removed,relabelled
+train,load,175341,175341,0,
+train,drop_nan_inf,175341,175341,0,
+train,drop_benign_attack_conflicts,175341,174401,940,
+train,resolve_attack_class_conflicts,174401,174401,0,15892.0
+train,drop_duplicates,174401,100811,73590,
+test,load,82332,82332,0,
+test,drop_nan_inf,82332,82332,0,
+test,drop_benign_attack_conflicts,82332,82318,14,
+test,resolve_attack_class_conflicts,82318,82318,0,5262.0
+test,drop_duplicates,82318,53940,28378,
+test,drop_rows_also_in_train,53940,52737,1203,
