@@ -1,7 +1,7 @@
 {
   "dataset": "unsw_nb15",
   "raw_dir": "dataset/UNSW_NB15",
-  "train_file_candidates": ["UNSW_NB15_training-set.csv", "UNSW_NB15_testing-set.csv"],
+  "train_file_candidates": ["unsw_train.csv", "unsw_test.csv"],
   "label_col": "attack_cat",
   "benign_label": "Normal",
   "drop_cols": ["id", "stcpb", "dtcpb"],

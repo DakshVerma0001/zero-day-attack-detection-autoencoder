@@ -11,7 +11,8 @@ few explainable families for SOC analysts.
 | Phase | UNSW-NB15 | CICIDS2017 (Engelen et al. 2021) |
 |---|---|---|
 | 1. Data pipeline | done | done |
-| 2–8 | — | — |
+| 2. Baselines | done | done |
+| 3–8 | — | — |
 
 ## Repository layout
 
@@ -33,6 +34,8 @@ figures/      publication figures (PDF + PNG)
 pip install -r requirements.txt
 python scripts/run_phase1.py --dataset unsw_nb15    # ~1 min
 python scripts/run_phase1.py --dataset cicids2017   # ~6 min
+python scripts/run_phase2.py --dataset unsw_nb15    # baselines, 5 seeds
+python scripts/run_phase2.py --dataset cicids2017
 ```
 
 Raw data is read from `dataset/UNSW_NB15/` and `dataset/CICIDS2017_corrected/`. Set
