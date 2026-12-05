@@ -1,0 +1,13 @@
+{
+  "percentiles": [95, 99],
+  "baseline": "plain-d2-z16",
+  "kinds": ["plain", "denoising", "vae"],
+  "depths": {"1": [32], "2": [64, 32], "3": [128, 64, 32]},
+  "latents": [4, 8, 16],
+  "train": {"epochs": 100, "batch_size": 512, "lr": 0.001, "patience": 10, "max_rows": 200000},
+  "noise_std": 0.1,
+  "beta": 0.1,
+  "cov_ridge": 0.01,
+  "min_val_attacks": 10,
+  "isolation_forest": {"n_estimators": 200, "max_samples": 256}
+}

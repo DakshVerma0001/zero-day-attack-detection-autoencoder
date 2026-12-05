@@ -12,7 +12,8 @@ few explainable families for SOC analysts.
 |---|---|---|
 | 1. Data pipeline | done | done |
 | 2. Baselines | done | done |
-| 3–8 | — | — |
+| 3. Improved detector | code ready, not yet run | code ready, not yet run |
+| 4–8 | — | — |
 
 ## Repository layout
 
@@ -36,6 +37,8 @@ python scripts/run_phase1.py --dataset unsw_nb15    # ~1 min
 python scripts/run_phase1.py --dataset cicids2017   # ~6 min
 python scripts/run_phase2.py --dataset unsw_nb15    # baselines, 5 seeds
 python scripts/run_phase2.py --dataset cicids2017
+python scripts/run_phase3.py --dataset unsw_nb15    # detector sweep, resumable
+python scripts/run_phase3.py --dataset cicids2017
 ```
 
 Raw data is read from `dataset/UNSW_NB15/` and `dataset/CICIDS2017_corrected/`. Set
@@ -74,6 +77,23 @@ from src.data.splits import iter_folds
 for fold in iter_folds(load_config("unsw_nb15")):
     fold.X["ae_train"], fold.X["ae_val"], fold.X["test"], fold.y["test"], fold.feature_names
 ```
+
+## Phase 3: improved detector
+
+- **Grid:** plain, denoising and variational autoencoders × encoder depth {1, 2, 3} × latent size
+  {4, 8, 16}, each scored by mean squared error or by the Mahalanobis distance of the residuals, with
+  and without a rank-averaged Isolation Forest ensemble (`configs/phase3.json`).
+- **Selection:** for unseen class k, the variant with the highest mean validation AUROC (benign
+  validation flows against validation flows of every *other* attack class). No detector trains on
+  attacks, and class k and the test set play no part. This assumes some attack types are already
+  known when the detector is configured, which the paper must state.
+- **References:** the plain autoencoder with the Phase 2 architecture, Isolation Forest, a label-free
+  selection rule (lowest benign validation loss) and a test-set oracle that is reported only as an
+  upper bound.
+- **Training cap:** every Phase 3 autoencoder uses at most 200,000 benign flows, so the CICIDS2017
+  plain AE here is not identical to the Phase 2 run, which used all of them.
+- **Statistics:** Wilcoxon signed-rank test over unseen classes (seed-averaged), exploratory
+  because there are only 8–9 classes and no multiple-comparison correction.
 
 ## UNSW-NB15 data decisions
 

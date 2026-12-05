@@ -30,8 +30,18 @@ class AutoencoderDetector:
     def _tensor(self, X: np.ndarray) -> torch.Tensor:
         return torch.as_tensor(X, dtype=torch.float32, device=self.device)
 
+    def _build(self, d: int) -> nn.Module:
+        hidden = self.hidden or [max(2, round(d * r)) for r in self.hidden_ratio]
+        return _mlp([d, *hidden, d])
+
+    def _reconstruct(self, X: torch.Tensor) -> torch.Tensor:
+        return self.net(X)
+
     def _errors(self, X: torch.Tensor) -> torch.Tensor:
-        return ((self.net(X) - X) ** 2).mean(dim=1)
+        return ((self._reconstruct(X) - X) ** 2).mean(dim=1)
+
+    def _train_loss(self, X: torch.Tensor) -> torch.Tensor:
+        return self._errors(X).mean()
 
     @torch.no_grad()
     def _mean_loss(self, X: torch.Tensor) -> float:
@@ -40,9 +50,7 @@ class AutoencoderDetector:
 
     def fit(self, X: np.ndarray, X_val: np.ndarray) -> "AutoencoderDetector":
         torch.manual_seed(self.seed)
-        d = X.shape[1]
-        hidden = self.hidden or [max(2, round(d * r)) for r in self.hidden_ratio]
-        self.net = _mlp([d, *hidden, d]).to(self.device)
+        self.net = self._build(X.shape[1]).to(self.device)
         opt = torch.optim.Adam(self.net.parameters(), lr=self.lr, weight_decay=self.weight_decay)
         train, val = self._tensor(X), self._tensor(X_val)
         gen = torch.Generator(device=self.device).manual_seed(self.seed)
@@ -51,7 +59,7 @@ class AutoencoderDetector:
             self.net.train()
             for idx in torch.randperm(len(train), device=self.device, generator=gen).split(self.batch_size):
                 opt.zero_grad()
-                self._errors(train[idx]).mean().backward()
+                self._train_loss(train[idx]).backward()
                 opt.step()
             if self.patience is None:
                 continue
@@ -64,6 +72,7 @@ class AutoencoderDetector:
                     break
         if best_state is not None:
             self.net.load_state_dict(best_state)
+        self.val_loss_ = self._mean_loss(val)
         return self
 
     @torch.no_grad()

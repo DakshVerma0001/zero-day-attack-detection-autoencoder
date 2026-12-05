@@ -89,9 +89,18 @@ def model_features(meta: dict, cfg: DatasetConfig) -> tuple[list[str], list[str]
             [c for c in meta["categorical_cols"] if c not in drop])
 
 
-def iter_folds(cfg: DatasetConfig, seeds: list[int] | None = None, classes: list[str] | None = None,
-               roles: tuple[str, ...] = ROLES):
-    """Yield one :class:`Fold` per (seed, unseen class).
+@dataclass
+class SeedData:
+    seed: int
+    X: np.ndarray
+    labels: np.ndarray
+    split: pd.DataFrame
+    classes: list[str]
+    preprocessor: Preprocessor
+
+
+def iter_seeds(cfg: DatasetConfig, seeds: list[int] | None = None):
+    """Yield every flow transformed with the preprocessor of one seed.
 
     The preprocessor depends only on the seed (benign train is identical across classes), so it is
     fitted once per seed and every row is transformed once per seed rather than once per fold.
@@ -105,17 +114,24 @@ def iter_folds(cfg: DatasetConfig, seeds: list[int] | None = None, classes: list
     # one feature set; otherwise near-threshold correlations change the features between seeds
     # and cross-seed explanation stability (Phase 5) would compare different feature spaces.
     keep = new().select_features(clean[benign & (clean["source"].to_numpy() == "train")])
+    classes = attack_classes(clean, cfg)
+    labels = clean[cfg.label_col].to_numpy()
     for seed in seeds or cfg.seeds:
         role = split[f"seed_{seed}"].to_numpy()
         pre = new().fit(clean[(role == "train") & benign], keep=keep)
-        X_all = pre.transform(clean)
-        label_all = clean[cfg.label_col].to_numpy()
-        for k in classes or attack_classes(clean, cfg):
-            masks = fold_masks(split, cfg, k, seed)
+        yield SeedData(seed, pre.transform(clean), labels, split, classes, pre)
+
+
+def iter_folds(cfg: DatasetConfig, seeds: list[int] | None = None, classes: list[str] | None = None,
+               roles: tuple[str, ...] = ROLES):
+    """Yield one :class:`Fold` per (seed, unseen class)."""
+    for data in iter_seeds(cfg, seeds):
+        for k in classes or data.classes:
+            masks = fold_masks(data.split, cfg, k, data.seed)
             yield Fold(
-                dataset=cfg.dataset, unseen_class=k, seed=seed,
-                X={r: X_all[masks[r]] for r in roles},
-                y={r: (label_all[masks[r]] != cfg.benign_label).astype(np.int8) for r in roles},
-                labels={r: label_all[masks[r]] for r in roles},
-                feature_names=pre.feature_names, preprocessor=pre,
+                dataset=cfg.dataset, unseen_class=k, seed=data.seed,
+                X={r: data.X[masks[r]] for r in roles},
+                y={r: (data.labels[masks[r]] != cfg.benign_label).astype(np.int8) for r in roles},
+                labels={r: data.labels[masks[r]] for r in roles},
+                feature_names=data.preprocessor.feature_names, preprocessor=data.preprocessor,
             )
