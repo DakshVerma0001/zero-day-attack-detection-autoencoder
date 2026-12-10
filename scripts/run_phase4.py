@@ -20,8 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.config import CONFIG_DIR, FIGURES_DIR, RESULTS_DIR, load_config  # noqa: E402
 from src.data.splits import fold_masks, iter_seeds  # noqa: E402
-from src.detector.models import VariantAutoencoder  # noqa: E402
-from src.explain.methods import AnomalyScore, background, lime_values, shap_values  # noqa: E402
+from src.explain.methods import background, lime_values, load_scorer, shap_values  # noqa: E402
 from src.utils.latex import write_latex_table  # noqa: E402
 
 METHODS = ["shap", "lime", "recon"]
@@ -44,12 +43,10 @@ def explain(cfg, p4: dict, out: Path, seeds: list[int], classes: list[str] | Non
             if path.exists():
                 continue
             variant = selected.loc[(seed, k)]
-            candidate, scoring = variant.removesuffix("+if").rsplit("-", 1)
-            if (candidate, scoring) not in scorers:
-                model = VariantAutoencoder.load(phase3 / "models" / f"seed{seed}_{candidate}.pt", seed)
-                f = AnomalyScore(model, scoring)
-                scorers[candidate, scoring] = f, np.percentile(f.predict(X_val), p4["threshold_percentile"])
-            f, threshold = scorers[candidate, scoring]
+            if variant not in scorers:
+                f = load_scorer(phase3, seed, variant)
+                scorers[variant] = f, np.percentile(f.predict(X_val), p4["threshold_percentile"])
+            f, threshold = scorers[variant]
 
             if seed == reference:
                 test = np.flatnonzero(fold_masks(data.split, cfg, k, seed)["test"] & (data.labels == k))
@@ -96,10 +93,11 @@ def report(cfg, p4: dict, out: Path, figures: Path) -> None:
             continue
         names, X = z["feature_names"], z["X"]
         for method in METHODS:
-            importance = np.abs(z[method]).mean(axis=0)
+            # Signed ranking: features that push the anomaly score up (see src/explain/quality.py).
+            importance = z[method].mean(axis=0)
             for rank, j in enumerate(np.argsort(-importance)[: p4["top_k"]], 1):
                 top.append({"unseen_class": k, "method": method, "rank": rank, "feature": names[j],
-                            "importance": importance[j], "mean_attribution": z[method][:, j].mean(),
+                            "mean_attribution": importance[j], "mean_abs": np.abs(z[method][:, j]).mean(),
                             "value_vs_benign": X[:, j].mean() - z["background"][:, j].mean()})
         shap.summary_plot(z["shap"], X, feature_names=list(names), max_display=p4["top_k"], show=False)
         plt.title(f"{cfg.dataset}: {k}")

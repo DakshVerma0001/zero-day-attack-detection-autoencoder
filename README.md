@@ -12,9 +12,10 @@ few explainable families for SOC analysts.
 |---|---|---|
 | 1. Data pipeline | done | done |
 | 2. Baselines | done | done |
-| 3. Improved detector | code ready, not yet run | code ready, not yet run |
-| 4. Explanations | code ready, not yet run | code ready, not yet run |
-| 5–8 | — | — |
+| 3. Improved detector | done | done |
+| 4. Explanations | done | done |
+| 5. Explanation quality | code ready, not yet run | code ready, not yet run |
+| 6–8 | — | — |
 
 ## Repository layout
 
@@ -41,6 +42,7 @@ python scripts/run_phase2.py --dataset cicids2017
 python scripts/run_phase3.py --dataset unsw_nb15    # detector sweep, resumable
 python scripts/run_phase3.py --dataset cicids2017
 python scripts/run_phase4.py --dataset unsw_nb15    # SHAP, LIME, per-feature error
+python scripts/run_phase5.py --dataset unsw_nb15    # fidelity, stability, agreement, sanity
 ```
 
 Raw data is read from `dataset/UNSW_NB15/` and `dataset/CICIDS2017_corrected/`. Set

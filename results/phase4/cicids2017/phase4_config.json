@@ -1,0 +1,12 @@
+{
+  "threshold_percentile": 95,
+  "alerts_per_class": 500,
+  "alerts_other_seeds": 100,
+  "background_rows": 20000,
+  "background_clusters": 100,
+  "background_draws": 1000,
+  "shap_samples": 200,
+  "lime_background": 5000,
+  "lime_samples": 2000,
+  "top_k": 10
+}

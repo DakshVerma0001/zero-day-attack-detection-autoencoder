@@ -1,0 +1,241 @@
+unseen_class,method,rank,feature,importance,mean_attribution,value_vs_benign
+Botnet,shap,1,Fwd Avg Packets/Bulk,1.9441456,1.942048,7.5294127
+Botnet,shap,2,Fwd Avg Bytes/Bulk,1.2798432,1.276921,8.073316
+Botnet,shap,3,Packet Length Mean,0.7907867,0.7907867,2.1967406
+Botnet,shap,4,Bwd Packet Length Mean,0.644942,0.644942,-2.2905512
+Botnet,shap,5,Fwd Packet Length Min,0.52469736,0.52469736,-1.2632078
+Botnet,shap,6,Fwd Packets Length Total,0.268862,-0.2631741,3.6780133
+Botnet,shap,7,Fwd Act Data Packets,0.24407642,0.24407642,2.817004
+Botnet,shap,8,Fwd Packet Length Std,0.2379857,-0.23798566,2.644631
+Botnet,shap,9,ACK Flag Count,0.18923427,0.18923427,1.87926
+Botnet,shap,10,Down/Up Ratio,0.181607,0.18138102,2.6986623
+Botnet,lime,1,Subflow Fwd Packets,1.4197396,-1.4197396,-0.11097884
+Botnet,lime,2,ICMP Code,0.3924272,-0.3924272,-1.8626451e-09
+Botnet,lime,3,ICMP Type,0.36334744,-0.36334744,1.8626451e-09
+Botnet,lime,4,RST Flag Count,0.1699808,-0.16998081,-0.25267044
+Botnet,lime,5,Bwd Avg Bytes/Bulk,0.16094331,-0.16094334,-0.3377242
+Botnet,lime,6,Fwd RST Flags,0.14799477,-0.14799477,-0.22046581
+Botnet,lime,7,Protocol=__other__,0.12957987,-0.12680689,-0.001
+Botnet,lime,8,Bwd RST Flags,0.12856188,-0.12856188,-0.13670929
+Botnet,lime,9,Total Backward Packets,0.11400188,0.10688736,2.3498912
+Botnet,lime,10,Total Fwd Packets,0.09252853,0.08784299,1.7845466
+Botnet,recon,1,Fwd Avg Packets/Bulk,3.0554817,3.0554817,7.5294127
+Botnet,recon,2,FIN Flag Count,3.0350318,3.0350323,1.3480824
+Botnet,recon,3,Fwd PSH Flags,2.5450268,2.5450265,0.22601105
+Botnet,recon,4,Bwd Packet Length Mean,1.3606056,1.3606056,-2.2905512
+Botnet,recon,5,Down/Up Ratio,1.0131062,1.0131061,2.6986623
+Botnet,recon,6,SYN Flag Count,0.7596363,0.75963616,1.3240888
+Botnet,recon,7,Bwd RST Flags,0.537573,0.537573,-0.13670929
+Botnet,recon,8,Bwd PSH Flags,0.49922442,0.49922442,0.22443408
+Botnet,recon,9,Bwd Packet Length Std,0.42088532,0.4208853,0.32421798
+Botnet,recon,10,Bwd IAT Min,0.3418919,0.34189186,-0.60162145
+BruteForce,shap,1,Bwd RST Flags,3.6234186,3.6218095,7.232899
+BruteForce,shap,2,RST Flag Count,0.4330175,-0.4231736,3.3004816
+BruteForce,shap,3,Total TCP Flow Time,0.32552305,-0.3206831,1.2318255
+BruteForce,shap,4,Bwd PSH Flags,0.3205602,0.32056028,1.8450861
+BruteForce,shap,5,Flow Bytes/s,0.29155937,0.29155934,-1.2184381
+BruteForce,shap,6,Down/Up Ratio,0.28946137,0.2881894,2.3002362
+BruteForce,shap,7,Protocol=17,0.15751734,0.15254267,-0.619
+BruteForce,shap,8,Fwd Act Data Packets,0.15522236,0.15522245,1.489421
+BruteForce,shap,9,Total Backward Packets,0.14436437,0.14278302,1.4166934
+BruteForce,shap,10,Idle Mean,0.13980792,0.13980788,-0.61330235
+BruteForce,lime,1,Subflow Fwd Packets,1.3610116,-1.3610113,-0.110978834
+BruteForce,lime,2,ICMP Type,0.4502371,-0.45023718,0.0
+BruteForce,lime,3,ICMP Code,0.4279266,-0.42792663,0.0
+BruteForce,lime,4,Fwd RST Flags,0.17964955,-0.17930582,-0.2152392
+BruteForce,lime,5,ECE Flag Count,0.1622582,-0.16225816,0.0
+BruteForce,lime,6,Bwd Avg Bytes/Bulk,0.15078348,-0.14896867,-0.31973597
+BruteForce,lime,7,Bwd RST Flags,0.1472786,0.13721256,7.232899
+BruteForce,lime,8,Protocol=__other__,0.13429637,-0.12793809,-0.001
+BruteForce,lime,9,Total Backward Packets,0.12724207,0.12724201,1.4166934
+BruteForce,lime,10,Fwd Avg Packets/Bulk,0.120985635,-0.12098557,-0.20569184
+BruteForce,recon,1,SYN Flag Count,3.7094502,3.7094505,1.3240888
+BruteForce,recon,2,Down/Up Ratio,2.8127196,2.81272,2.3002362
+BruteForce,recon,3,FIN Flag Count,1.4927225,1.4927222,1.3538764
+BruteForce,recon,4,Bwd RST Flags,1.1402599,1.1402602,7.232899
+BruteForce,recon,5,Bwd PSH Flags,0.43002608,0.43002585,1.8450861
+BruteForce,recon,6,Fwd IAT Min,0.30496088,0.3049609,-0.12810123
+BruteForce,recon,7,Bwd Header Length,0.30018753,0.30018747,1.5394282
+BruteForce,recon,8,Bwd Packet Length Min,0.27832338,0.27832338,-1.2495761
+BruteForce,recon,9,Total Backward Packets,0.22012371,0.2201237,1.4166934
+BruteForce,recon,10,Packet Length Mean,0.15105303,0.15105313,-1.5697409
+DDoS,shap,1,Packet Length Mean,0.9109599,0.9109598,1.8804691
+DDoS,shap,2,Fwd RST Flags,0.5043242,0.504148,2.3928502
+DDoS,shap,3,Bwd Avg Bytes/Bulk,0.3878343,0.3878342,0.31017217
+DDoS,shap,4,Bwd Packet Length Max,0.3701779,0.37017792,2.0189857
+DDoS,shap,5,Idle Mean,0.3631748,0.36317235,0.6881544
+DDoS,shap,6,Fwd Packet Length Mean,0.35463214,0.35417858,-2.5120955
+DDoS,shap,7,Bwd Packet Length Mean,0.31924987,-0.31925,2.060829
+DDoS,shap,8,Fwd Packets Length Total,0.31494185,0.31494176,-1.1252782
+DDoS,shap,9,RST Flag Count,0.27421293,0.2741878,2.0365942
+DDoS,shap,10,Total TCP Flow Time,0.20491883,0.2049188,1.1729647
+DDoS,lime,1,Subflow Fwd Packets,1.4451602,-1.4451602,-0.110978834
+DDoS,lime,2,ICMP Type,0.3999158,-0.39991567,0.0
+DDoS,lime,3,ICMP Code,0.37876227,-0.37876227,0.0
+DDoS,lime,4,Bwd Avg Bytes/Bulk,0.15166259,-0.09980707,0.31017217
+DDoS,lime,5,Fwd Avg Packets/Bulk,0.12952521,-0.12952517,-0.21379788
+DDoS,lime,6,Protocol=__other__,0.12654142,-0.118451566,-0.001
+DDoS,lime,7,Fwd Avg Bytes/Bulk,0.12535901,-0.12535901,-0.21749732
+DDoS,lime,8,Bwd Packets Length Total,0.12279577,0.122795716,1.521819
+DDoS,lime,9,ECE Flag Count,0.11991296,-0.1196146,0.0
+DDoS,lime,10,Bwd RST Flags,0.11965363,-0.11965335,-0.13670932
+DDoS,recon,1,Fwd Packet Length Mean,6.1277947,6.127791,-2.5120955
+DDoS,recon,2,Fwd Packets Length Total,2.5328083,2.532808,-1.1252782
+DDoS,recon,3,Fwd Packet Length Max,2.2277887,2.2277887,-0.8831161
+DDoS,recon,4,Down/Up Ratio,1.6809572,1.6809566,-1.1338302
+DDoS,recon,5,Fwd Packet Length Std,0.91708195,0.917082,0.14338888
+DDoS,recon,6,Packet Length Mean,0.8747355,0.8747356,1.8804691
+DDoS,recon,7,Bwd Packet Length Mean,0.8295185,0.82951784,2.060829
+DDoS,recon,8,Fwd IAT Min,0.7020433,0.70204335,-0.34953928
+DDoS,recon,9,Packet Length Max,0.6663118,0.66631204,1.9958425
+DDoS,recon,10,Packet Length Std,0.62730473,0.6273049,2.0267801
+DoS,shap,1,Bwd Avg Bytes/Bulk,0.97643614,0.97484195,1.5830846
+DoS,shap,2,Fwd RST Flags,0.49345574,0.48370808,3.1961017
+DoS,shap,3,RST Flag Count,0.469082,0.45034534,2.7814488
+DoS,shap,4,Packet Length Mean,0.42553878,0.4202221,1.760377
+DoS,shap,5,Bwd Avg Bulk Rate,0.36021036,0.35368353,1.9958172
+DoS,shap,6,Protocol=6,0.35046574,-0.3326875,0.62
+DoS,shap,7,Bwd Packets Length Total,0.2984162,-0.25274608,1.3568903
+DoS,shap,8,ACK Flag Count,0.21778654,0.21529584,0.82334757
+DoS,shap,9,Protocol=17,0.20703837,-0.1881647,-0.619
+DoS,shap,10,Bwd Packet Length Max,0.18551463,0.17760876,1.7639837
+DoS,lime,1,Subflow Fwd Packets,0.7185335,-0.71853346,-0.110978834
+DoS,lime,2,ICMP Type,0.38061395,-0.38031152,0.0
+DoS,lime,3,ICMP Code,0.36564714,-0.36564717,0.0
+DoS,lime,4,Bwd Avg Bytes/Bulk,0.19296733,0.02014579,1.5830846
+DoS,lime,5,RST Flag Count,0.15114436,0.13502486,2.7814488
+DoS,lime,6,Bwd RST Flags,0.14542401,-0.14146526,-0.051131945
+DoS,lime,7,Fwd RST Flags,0.13147253,0.10994111,3.1961017
+DoS,lime,8,Protocol=__other__,0.125098,-0.11864946,-0.001
+DoS,lime,9,Fwd Avg Packets/Bulk,0.12246322,-0.115335785,-0.01082943
+DoS,lime,10,Fwd Avg Bytes/Bulk,0.09968787,-0.09555173,0.033406116
+DoS,recon,1,Fwd IAT Min,1.2351575,1.235157,-0.47492805
+DoS,recon,2,Down/Up Ratio,1.1202551,1.1202554,-0.67335314
+DoS,recon,3,Bwd Packet Length Mean,0.9159109,0.91591126,1.7620938
+DoS,recon,4,Packet Length Mean,0.78898656,0.7889863,1.760377
+DoS,recon,5,Bwd Packet Length Max,0.62867165,0.62867165,1.7639837
+DoS,recon,6,Packet Length Max,0.5378622,0.5378622,1.8250432
+DoS,recon,7,Packet Length Std,0.42009532,0.42009538,1.8503976
+DoS,recon,8,Fwd Packet Length Mean,0.39672515,0.3967252,0.1641366
+DoS,recon,9,Bwd IAT Min,0.33299965,0.3329995,0.303517
+DoS,recon,10,Bwd Packets Length Total,0.30705774,0.3070579,1.3568903
+Heartbleed,shap,1,Total Backward Packets,1.5782117,1.5782117,6.1987457
+Heartbleed,shap,2,ACK Flag Count,0.8204296,0.8204296,4.382113
+Heartbleed,shap,3,Total Fwd Packets,0.6934747,0.6934747,6.5413675
+Heartbleed,shap,4,Packet Length Mean,0.5677887,0.5677887,2.3774893
+Heartbleed,shap,5,Bwd Avg Bytes/Bulk,0.48736608,0.48736608,3.4943068
+Heartbleed,shap,6,Bwd Packets Length Total,0.39591876,-0.39591876,4.301593
+Heartbleed,shap,7,Bwd Avg Bulk Rate,0.22355303,0.22355303,3.0889487
+Heartbleed,shap,8,Fwd PSH Flags,0.1885922,0.18859221,5.0809093
+Heartbleed,shap,9,Bwd Packet Length Max,0.17498803,0.17498803,2.446994
+Heartbleed,shap,10,Bwd Header Length,0.17173007,0.17173006,4.372236
+Heartbleed,lime,1,Subflow Fwd Packets,0.6988968,-0.6988968,-0.110978834
+Heartbleed,lime,2,ICMP Code,0.6171592,-0.6171592,0.0
+Heartbleed,lime,3,ICMP Type,0.25289252,-0.25289252,0.0
+Heartbleed,lime,4,RST Flag Count,0.19933453,-0.17418073,-0.044555496
+Heartbleed,lime,5,Bwd Avg Bytes/Bulk,0.1911861,0.1911861,3.4943068
+Heartbleed,lime,6,Fwd RST Flags,0.16806877,-0.13708661,0.01710836
+Heartbleed,lime,7,ACK Flag Count,0.15749925,0.15749927,4.382113
+Heartbleed,lime,8,Protocol=__other__,0.1420055,-0.1420055,-0.001
+Heartbleed,lime,9,Bwd RST Flags,0.13790508,-0.13790508,-0.13670932
+Heartbleed,lime,10,Total Backward Packets,0.12244601,0.12244601,6.1987457
+Heartbleed,recon,1,Bwd Avg Packets/Bulk,4.245348,4.245348,3.2669923
+Heartbleed,recon,2,SYN Flag Count,3.784436,3.7844362,-0.5184184
+Heartbleed,recon,3,Down/Up Ratio,2.4450142,2.4450142,-0.85042524
+Heartbleed,recon,4,Active Mean,2.0704386,2.0704386,-0.47002298
+Heartbleed,recon,5,FIN Flag Count,1.4459621,1.4459621,-0.57988995
+Heartbleed,recon,6,Fwd Packet Length Mean,1.3928428,1.3928428,-2.3771157
+Heartbleed,recon,7,Fwd Packet Length Max,1.0537297,1.0537297,0.16083136
+Heartbleed,recon,8,Idle Mean,0.8345829,0.8345829,-0.420585
+Heartbleed,recon,9,Fwd Act Data Packets,0.7751002,0.7751002,4.7742195
+Heartbleed,recon,10,Packet Length Max,0.77045614,0.77045614,2.4336534
+Infiltration,shap,1,Down/Up Ratio,0.094229706,0.074390076,1.2506006
+Infiltration,shap,2,Bwd RST Flags,0.07788005,0.07260503,2.6958785
+Infiltration,shap,3,Subflow Fwd Packets,0.07106573,0.063740864,1.7655725
+Infiltration,shap,4,Fwd URG Flags,0.05438864,0.05438864,0.6201489
+Infiltration,shap,5,SYN Flag Count,0.054042798,0.050064407,1.7697812
+Infiltration,shap,6,Idle Std,0.040253505,0.02475929,0.6178886
+Infiltration,shap,7,Fwd Packet Length Mean,0.031017777,-0.0023822146,-2.7119842
+Infiltration,shap,8,Active Std,0.027956635,0.02058731,0.6011191
+Infiltration,shap,9,RST Flag Count,0.027919818,-0.019296391,1.1129098
+Infiltration,shap,10,Bwd Packet Length Mean,0.02774971,-0.020371947,-2.990785
+Infiltration,lime,1,Subflow Fwd Packets,0.5251028,-0.34796894,1.7655725
+Infiltration,lime,2,Bwd RST Flags,0.24999645,-0.06050693,2.6958785
+Infiltration,lime,3,Fwd Avg Packets/Bulk,0.16144326,-0.14746563,0.09548985
+Infiltration,lime,4,Idle Std,0.14059728,-0.06110379,0.6178886
+Infiltration,lime,5,Fwd Avg Bytes/Bulk,0.12551032,-0.11491397,0.08982734
+Infiltration,lime,6,Fwd RST Flags,0.10690126,-0.10690128,-0.22046584
+Infiltration,lime,7,ICMP Type,0.10376617,-0.09889593,0.38070527
+Infiltration,lime,8,ICMP Code,0.092677444,-0.085649066,0.38067415
+Infiltration,lime,9,Active Std,0.08883735,-0.038594965,0.6011191
+Infiltration,lime,10,ECE Flag Count,0.086419165,-0.080353074,0.30062455
+Infiltration,recon,1,Fwd URG Flags,5.9774814,5.977483,0.6201489
+Infiltration,recon,2,Down/Up Ratio,3.1019444,3.1019444,1.2506006
+Infiltration,recon,3,SYN Flag Count,2.4596126,2.4596126,1.7697812
+Infiltration,recon,4,Active Std,1.6076033,1.607602,0.6011191
+Infiltration,recon,5,CWR Flag Count,1.3668352,1.3668362,0.30064362
+Infiltration,recon,6,ECE Flag Count,1.3430504,1.3430508,0.30062455
+Infiltration,recon,7,Bwd RST Flags,1.2310786,1.2310786,2.6958785
+Infiltration,recon,8,Subflow Fwd Packets,0.9703273,0.970327,1.7655725
+Infiltration,recon,9,FIN Flag Count,0.9055027,0.90550256,0.37907925
+Infiltration,recon,10,Fwd IAT Std,0.6919502,0.69194996,0.07467342
+PortScan,shap,1,Down/Up Ratio,0.06353084,0.06299156,-2.2017422
+PortScan,shap,2,Fwd Packet Length Mean,0.025933698,0.024975358,-3.3901432
+PortScan,shap,3,Fwd RST Flags,0.02522692,0.01108008,1.7081614
+PortScan,shap,4,Flow Packets/s,0.018681949,0.017016385,1.0785886
+PortScan,shap,5,ICMP Type,0.01768678,0.01768678,0.34063104
+PortScan,shap,6,ICMP Code,0.017437054,0.017437052,0.34060317
+PortScan,shap,7,Fwd Packet Length Max,0.015168381,0.014654999,-2.384298
+PortScan,shap,8,SYN Flag Count,0.014972101,-0.002147382,1.2137247
+PortScan,shap,9,Packet Length Mean,0.013729928,0.012354478,-2.7347522
+PortScan,shap,10,Flow Duration,0.013606962,0.01229603,-0.9642875
+PortScan,lime,1,Subflow Fwd Packets,0.5585001,-0.5566363,-0.09080087
+PortScan,lime,2,Fwd Avg Packets/Bulk,0.134049,-0.13404901,-0.21379788
+PortScan,lime,3,Idle Std,0.109599285,-0.10479701,-0.33590147
+PortScan,lime,4,Fwd Avg Bytes/Bulk,0.108984105,-0.10898407,-0.21749732
+PortScan,lime,5,Bwd Avg Bytes/Bulk,0.108932324,-0.09335466,-0.09196495
+PortScan,lime,6,Bwd Avg Bulk Rate,0.10168049,-0.08678678,-0.039445177
+PortScan,lime,7,Active Std,0.09621107,-0.09171835,-0.363187
+PortScan,lime,8,Bwd RST Flags,0.091339566,-0.083278745,0.106567785
+PortScan,lime,9,ICMP Type,0.08900001,-0.08026793,0.34063104
+PortScan,lime,10,Bwd Avg Packets/Bulk,0.08545974,-0.07296616,-0.15300919
+PortScan,recon,1,Down/Up Ratio,1.9855188,1.9855183,-2.2017422
+PortScan,recon,2,Fwd IAT Min,1.6047366,1.6047368,0.11923177
+PortScan,recon,3,SYN Flag Count,0.8510598,0.8510599,1.2137247
+PortScan,recon,4,Flow Packets/s,0.8442659,0.84426576,1.0785886
+PortScan,recon,5,Subflow Fwd Packets,0.73008627,0.7300863,-0.09080087
+PortScan,recon,6,ICMP Code,0.5885401,0.58854026,0.34060317
+PortScan,recon,7,ICMP Type,0.58316284,0.5831631,0.34063104
+PortScan,recon,8,Fwd Packet Length Mean,0.5667515,0.56675154,-3.3901432
+PortScan,recon,9,Flow Duration,0.47073773,0.47073773,-0.9642875
+PortScan,recon,10,Total TCP Flow Time,0.37574366,0.37574378,0.19134057
+WebAttack,shap,1,Total Fwd Packets,0.6738779,0.67387795,3.887915
+WebAttack,shap,2,ACK Flag Count,0.56307524,0.5630752,2.7672417
+WebAttack,shap,3,Fwd Packets Length Total,0.49817505,0.49817505,3.2508857
+WebAttack,shap,4,Fwd PSH Flags,0.4896206,0.4860417,5.0003314
+WebAttack,shap,5,Total Backward Packets,0.48803827,0.48803833,3.2233508
+WebAttack,shap,6,Idle Mean,0.38583016,0.38583022,-0.61330235
+WebAttack,shap,7,Flow Duration,0.36121988,0.36121985,1.2949971
+WebAttack,shap,8,Bwd Header Length,0.32031077,0.32031074,2.6369772
+WebAttack,shap,9,Bwd PSH Flags,0.2930398,0.29303986,4.7344017
+WebAttack,shap,10,Protocol=17,0.29273748,-0.2927375,-0.619
+WebAttack,lime,1,Subflow Fwd Packets,0.7295621,-0.72956204,-0.110978834
+WebAttack,lime,2,ICMP Code,0.4163372,-0.4163372,-1.8626451e-09
+WebAttack,lime,3,ICMP Type,0.37626585,-0.37626585,0.0
+WebAttack,lime,4,Bwd Avg Bytes/Bulk,0.21733135,-0.21733135,-0.33772418
+WebAttack,lime,5,RST Flag Count,0.19190302,-0.19190308,-0.25267044
+WebAttack,lime,6,Fwd RST Flags,0.18231824,-0.18231824,-0.22046581
+WebAttack,lime,7,ACK Flag Count,0.15618722,0.15618722,2.7672417
+WebAttack,lime,8,Bwd RST Flags,0.14659029,-0.1465903,-0.13670929
+WebAttack,lime,9,Protocol=__other__,0.12548555,-0.121219374,-0.001
+WebAttack,lime,10,Total Backward Packets,0.124652356,0.12465235,3.2233508
+WebAttack,recon,1,Down/Up Ratio,6.6784663,6.678465,-1.9665155
+WebAttack,recon,2,Active Mean,5.575453,5.5754533,-0.60281
+WebAttack,recon,3,Idle Mean,3.255472,3.255472,-0.61330235
+WebAttack,recon,4,FIN Flag Count,2.7886322,2.7886322,1.3480821
+WebAttack,recon,5,Fwd IAT Min,0.95148075,0.95148057,0.8587834
+WebAttack,recon,6,Total Fwd Packets,0.70247537,0.7024753,3.887915
+WebAttack,recon,7,Fwd Act Data Packets,0.44685522,0.44685528,4.686197
+WebAttack,recon,8,Bwd Packet Length Mean,0.423913,0.42391306,1.3893733
+WebAttack,recon,9,RST Flag Count,0.33110225,0.33110225,-0.25267044
+WebAttack,recon,10,SYN Flag Count,0.29785556,0.29785553,1.3240887

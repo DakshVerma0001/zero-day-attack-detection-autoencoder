@@ -5,6 +5,8 @@ Mahalanobis distance from dominating the attributions.
 """
 from __future__ import annotations
 
+from pathlib import Path
+
 import numpy as np
 import torch
 from torch import nn
@@ -41,6 +43,12 @@ class AnomalyScore(nn.Module):
 
     def feature_errors(self, X: np.ndarray) -> np.ndarray:
         return self._batched(lambda b: self.residual(b) ** 2, X)
+
+
+def load_scorer(phase3_dir: Path, seed: int, variant: str) -> AnomalyScore:
+    """The autoencoder part of a Phase 3 variant; an Isolation Forest ensemble member is not explained."""
+    candidate, scoring = variant.removesuffix("+if").rsplit("-", 1)
+    return AnomalyScore(VariantAutoencoder.load(phase3_dir / "models" / f"seed{seed}_{candidate}.pt", seed), scoring)
 
 
 def background(X_benign: np.ndarray, p4: dict, seed: int) -> np.ndarray:
