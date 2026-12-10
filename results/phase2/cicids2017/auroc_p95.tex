@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{AUROC, CICIDS2017, mean\textpm{}std over seeds.}
+\label{tab:cicids2017_auroc_p95}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Unseen class & random\_forest & xgboost & isolation\_forest & ocsvm & autoencoder & hindy\_ae & hindy\_ocsvm \\
+\midrule
+Botnet & 0.991\textpm{}0.004 & 0.970\textpm{}0.013 & 0.742\textpm{}0.015 & 0.076\textpm{}0.003 & 0.785\textpm{}0.025 & 0.761\textpm{}0.026 & 0.081\textpm{}0.002 \\
+BruteForce & 0.811\textpm{}0.059 & 0.946\textpm{}0.026 & 0.870\textpm{}0.011 & 0.803\textpm{}0.029 & 0.951\textpm{}0.010 & 0.917\textpm{}0.011 & 0.797\textpm{}0.024 \\
+DDoS & 1.000\textpm{}0.000 & 1.000\textpm{}0.000 & 0.877\textpm{}0.015 & 0.985\textpm{}0.002 & 0.989\textpm{}0.008 & 0.991\textpm{}0.008 & 0.976\textpm{}0.001 \\
+DoS & 0.998\textpm{}0.001 & 0.993\textpm{}0.002 & 0.895\textpm{}0.016 & 0.946\textpm{}0.007 & 0.967\textpm{}0.017 & 0.932\textpm{}0.018 & 0.945\textpm{}0.007 \\
+Heartbleed & 0.996\textpm{}0.001 & 0.994\textpm{}0.004 & 0.994\textpm{}0.004 & 0.998\textpm{}0.001 & 0.999\textpm{}0.001 & 0.996\textpm{}0.005 & 0.996\textpm{}0.001 \\
+Infiltration & 0.732\textpm{}0.031 & 0.977\textpm{}0.006 & 0.974\textpm{}0.003 & 0.961\textpm{}0.002 & 0.956\textpm{}0.010 & 0.986\textpm{}0.001 & 0.960\textpm{}0.001 \\
+PortScan & 0.997\textpm{}0.000 & 0.998\textpm{}0.000 & 0.978\textpm{}0.003 & 0.937\textpm{}0.009 & 0.984\textpm{}0.006 & 0.993\textpm{}0.001 & 0.944\textpm{}0.004 \\
+WebAttack & 0.985\textpm{}0.007 & 0.959\textpm{}0.025 & 0.899\textpm{}0.007 & 0.915\textpm{}0.003 & 0.941\textpm{}0.015 & 0.930\textpm{}0.024 & 0.907\textpm{}0.004 \\
+Macro avg & 0.939\textpm{}0.007 & 0.980\textpm{}0.001 & 0.904\textpm{}0.003 & 0.828\textpm{}0.003 & 0.946\textpm{}0.005 & 0.938\textpm{}0.005 & 0.826\textpm{}0.005 \\
+\bottomrule
+\end{tabular}
+\end{table}

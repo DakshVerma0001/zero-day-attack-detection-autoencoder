@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Detection rate at the supervised default threshold 0.5, CICIDS2017, mean\textpm{}std over seeds.}
+\label{tab:cicids2017_dr_native}
+\small
+\begin{tabular}{lrr}
+\toprule
+Unseen class & random\_forest & xgboost \\
+\midrule
+Botnet & 0.000\textpm{}0.000 & 0.000\textpm{}0.000 \\
+BruteForce & 0.000\textpm{}0.000 & 0.000\textpm{}0.000 \\
+DDoS & 0.998\textpm{}0.001 & 0.993\textpm{}0.007 \\
+DoS & 0.000\textpm{}0.000 & 0.000\textpm{}0.000 \\
+Heartbleed & 0.000\textpm{}0.000 & 0.000\textpm{}0.000 \\
+Infiltration & 0.017\textpm{}0.000 & 0.026\textpm{}0.002 \\
+PortScan & 0.201\textpm{}0.076 & 0.158\textpm{}0.053 \\
+WebAttack & 0.000\textpm{}0.000 & 0.000\textpm{}0.000 \\
+Macro avg & 0.152\textpm{}0.009 & 0.147\textpm{}0.007 \\
+\bottomrule
+\end{tabular}
+\end{table}

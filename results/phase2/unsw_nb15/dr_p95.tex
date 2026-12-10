@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\caption{Detection rate at the 95th benign-validation percentile, UNSW-NB15, mean\textpm{}std over seeds.}
+\label{tab:unsw_nb15_dr_p95}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Unseen class & random\_forest & xgboost & isolation\_forest & ocsvm & autoencoder & hindy\_ae & hindy\_ocsvm \\
+\midrule
+DoS & 0.982\textpm{}0.000 & 0.980\textpm{}0.000 & 0.102\textpm{}0.000 & 0.180\textpm{}0.000 & 0.599\textpm{}0.000 & 0.358\textpm{}0.000 & 0.178\textpm{}0.000 \\
+Macro avg & 0.982\textpm{}0.000 & 0.980\textpm{}0.000 & 0.102\textpm{}0.000 & 0.180\textpm{}0.000 & 0.599\textpm{}0.000 & 0.358\textpm{}0.000 & 0.178\textpm{}0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

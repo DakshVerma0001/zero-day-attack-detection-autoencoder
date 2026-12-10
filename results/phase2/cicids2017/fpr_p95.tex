@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{False positive rate at the 95th benign-validation percentile, CICIDS2017, mean\textpm{}std over seeds.}
+\label{tab:cicids2017_fpr_p95}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Unseen class & random\_forest & xgboost & isolation\_forest & ocsvm & autoencoder & hindy\_ae & hindy\_ocsvm \\
+\midrule
+Botnet & 0.027\textpm{}0.002 & 0.050\textpm{}0.000 & 0.050\textpm{}0.001 & 0.049\textpm{}0.000 & 0.050\textpm{}0.000 & 0.050\textpm{}0.000 & 0.049\textpm{}0.000 \\
+BruteForce & 0.024\textpm{}0.001 & 0.050\textpm{}0.000 & 0.050\textpm{}0.001 & 0.049\textpm{}0.000 & 0.050\textpm{}0.000 & 0.050\textpm{}0.000 & 0.049\textpm{}0.000 \\
+DDoS & 0.027\textpm{}0.000 & 0.050\textpm{}0.001 & 0.050\textpm{}0.001 & 0.049\textpm{}0.000 & 0.050\textpm{}0.000 & 0.050\textpm{}0.000 & 0.049\textpm{}0.000 \\
+DoS & 0.016\textpm{}0.000 & 0.050\textpm{}0.000 & 0.050\textpm{}0.001 & 0.049\textpm{}0.000 & 0.050\textpm{}0.000 & 0.050\textpm{}0.000 & 0.049\textpm{}0.000 \\
+Heartbleed & 0.027\textpm{}0.001 & 0.050\textpm{}0.001 & 0.050\textpm{}0.001 & 0.049\textpm{}0.000 & 0.050\textpm{}0.000 & 0.050\textpm{}0.000 & 0.049\textpm{}0.000 \\
+Infiltration & 0.024\textpm{}0.001 & 0.050\textpm{}0.000 & 0.050\textpm{}0.001 & 0.049\textpm{}0.000 & 0.050\textpm{}0.000 & 0.050\textpm{}0.000 & 0.049\textpm{}0.000 \\
+PortScan & 0.027\textpm{}0.001 & 0.050\textpm{}0.001 & 0.050\textpm{}0.001 & 0.049\textpm{}0.000 & 0.050\textpm{}0.000 & 0.050\textpm{}0.000 & 0.049\textpm{}0.000 \\
+WebAttack & 0.026\textpm{}0.001 & 0.050\textpm{}0.001 & 0.050\textpm{}0.001 & 0.049\textpm{}0.000 & 0.050\textpm{}0.000 & 0.050\textpm{}0.000 & 0.049\textpm{}0.000 \\
+Macro avg & 0.025\textpm{}0.000 & 0.050\textpm{}0.000 & 0.050\textpm{}0.001 & 0.049\textpm{}0.000 & 0.050\textpm{}0.000 & 0.050\textpm{}0.000 & 0.049\textpm{}0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\caption{False positive rate at the 95th benign-validation percentile, UNSW-NB15, mean\textpm{}std over seeds.}
+\label{tab:unsw_nb15_fpr_p95}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Unseen class & random\_forest & xgboost & isolation\_forest & ocsvm & autoencoder & hindy\_ae & hindy\_ocsvm \\
+\midrule
+DoS & 0.187\textpm{}0.000 & 0.194\textpm{}0.000 & 0.072\textpm{}0.000 & 0.080\textpm{}0.000 & 0.097\textpm{}0.000 & 0.084\textpm{}0.000 & 0.083\textpm{}0.000 \\
+Macro avg & 0.187\textpm{}0.000 & 0.194\textpm{}0.000 & 0.072\textpm{}0.000 & 0.080\textpm{}0.000 & 0.097\textpm{}0.000 & 0.084\textpm{}0.000 & 0.083\textpm{}0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

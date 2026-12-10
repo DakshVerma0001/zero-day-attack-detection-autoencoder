@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Marginal effect of each factor, UNSW-NB15.}
+\label{tab:unsw_nb15_factors}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+factor & level & val\_auroc & auroc & auprc & dr & fpr \\
+\midrule
+kind & denoising & 0.856 & 0.777 & 0.192 & 0.357 & 0.093 \\
+kind & plain & 0.855 & 0.778 & 0.192 & 0.361 & 0.092 \\
+kind & vae & 0.868 & 0.794 & 0.195 & 0.391 & 0.096 \\
+depth & 1 & 0.841 & 0.754 & 0.177 & 0.294 & 0.091 \\
+depth & 2 & 0.864 & 0.792 & 0.198 & 0.385 & 0.092 \\
+depth & 3 & 0.874 & 0.803 & 0.204 & 0.429 & 0.098 \\
+latent & 16 & 0.866 & 0.789 & 0.198 & 0.385 & 0.093 \\
+latent & 4 & 0.851 & 0.772 & 0.19 & 0.349 & 0.092 \\
+latent & 8 & 0.861 & 0.788 & 0.192 & 0.375 & 0.096 \\
+scoring & maha & 0.87 & 0.784 & 0.198 & 0.351 & 0.092 \\
+scoring & mse & 0.849 & 0.782 & 0.188 & 0.388 & 0.095 \\
+ensemble & False & 0.865 & 0.824 & 0.204 & 0.446 & 0.097 \\
+ensemble & True & 0.854 & 0.743 & 0.183 & 0.293 & 0.09 \\
+\bottomrule
+\end{tabular}
+\end{table}

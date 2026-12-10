@@ -1,0 +1,50 @@
+{
+  "dataset": "unsw_nb15",
+  "raw_dir": "dataset/UNSW_NB15",
+  "label_col": "attack_cat",
+  "benign_label": "Normal",
+  "drop_cols": [
+    "id",
+    "stcpb",
+    "dtcpb"
+  ],
+  "categorical_cols": [
+    "proto",
+    "service",
+    "state"
+  ],
+  "shortcut_cols": [
+    "sttl",
+    "dttl",
+    "ct_state_ttl"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "train_file_candidates": [
+    "unsw_train.csv",
+    "unsw_test.csv"
+  ],
+  "binary_label_col": "label",
+  "drop_shortcuts": true,
+  "val_frac": 0.15,
+  "test_frac": null,
+  "split_seed": null,
+  "unseen_from_all_sources": false,
+  "corr_threshold": 0.98,
+  "max_categories": 20,
+  "min_category_freq": 0.001,
+  "clip_value": 10.0,
+  "environment": {
+    "python": "3.13.16",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "pyarrow": "23.0.1",
+    "matplotlib": "3.10.0"
+  }
+}

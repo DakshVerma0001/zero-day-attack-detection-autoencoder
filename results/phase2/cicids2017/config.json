@@ -1,0 +1,45 @@
+{
+  "dataset": "cicids2017",
+  "raw_dir": "dataset/CICIDS2017_corrected",
+  "label_col": "family",
+  "benign_label": "Benign",
+  "drop_cols": [
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Avg Packet Size"
+  ],
+  "categorical_cols": [
+    "Protocol"
+  ],
+  "shortcut_cols": [
+    "Init Fwd Win Bytes",
+    "Init Bwd Win Bytes",
+    "Fwd Seg Size Min"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "train_file_candidates": [],
+  "binary_label_col": null,
+  "drop_shortcuts": true,
+  "val_frac": 0.15,
+  "test_frac": 0.3,
+  "split_seed": 2017,
+  "unseen_from_all_sources": true,
+  "corr_threshold": 0.98,
+  "max_categories": 20,
+  "min_category_freq": 0.001,
+  "clip_value": 10.0,
+  "environment": {
+    "python": "3.13.16",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "pyarrow": "23.0.1",
+    "matplotlib": "3.10.0"
+  }
+}

@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Detection rate at the 95th benign-validation percentile, UNSW-NB15.}
+\label{tab:unsw_nb15_p3_dr}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Unseen class & proposed & plain\_ae & isolation\_forest \\
+\midrule
+Analysis & 0.293\textpm{}0.186 & 0.552\textpm{}0.262 & 0.000\textpm{}0.000 \\
+Backdoor & 0.557\textpm{}0.079 & 0.410\textpm{}0.080 & 0.060\textpm{}0.009 \\
+DoS & 0.674\textpm{}0.053 & 0.621\textpm{}0.040 & 0.112\textpm{}0.009 \\
+Exploits & 0.798\textpm{}0.037 & 0.749\textpm{}0.043 & 0.069\textpm{}0.009 \\
+Fuzzers & 0.258\textpm{}0.076 & 0.306\textpm{}0.044 & 0.095\textpm{}0.016 \\
+Generic & 0.938\textpm{}0.002 & 0.928\textpm{}0.007 & 0.814\textpm{}0.008 \\
+Reconnaissance & 0.333\textpm{}0.084 & 0.227\textpm{}0.042 & 0.024\textpm{}0.019 \\
+Shellcode & 0.169\textpm{}0.067 & 0.084\textpm{}0.042 & 0.102\textpm{}0.091 \\
+Worms & 0.707\textpm{}0.080 & 0.619\textpm{}0.112 & 0.186\textpm{}0.023 \\
+Macro avg & 0.525\textpm{}0.056 & 0.499\textpm{}0.027 & 0.162\textpm{}0.014 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -81,6 +81,17 @@ class VariantAutoencoder(AutoencoderDetector):
             maha.append(((z @ self.precision_) * z).sum(dim=1).cpu())
         return {"mse": torch.cat(mse).numpy().astype(np.float64), "maha": torch.cat(maha).numpy()}
 
+    @classmethod
+    def load(cls, path: Path, seed: int) -> "VariantAutoencoder":
+        ckpt = torch.load(path, map_location="cpu", weights_only=True)
+        model = cls(seed, ckpt["kind"], ckpt["widths"], ckpt["latent"], noise_std=0.0, beta=0.0, cov_ridge=0.0)
+        model.net = model._build(len(ckpt["res_mean"]))
+        model.net.load_state_dict(ckpt["state"])
+        model.net.to(model.device).eval()
+        model.res_mean_ = ckpt["res_mean"].to(model.device)
+        model.precision_ = ckpt["precision"].to(model.device)
+        return model
+
     def save(self, path: Path) -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
         torch.save({"kind": self.kind, "widths": self.widths, "latent": self.latent,

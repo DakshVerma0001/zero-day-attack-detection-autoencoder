@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{AUROC at the 95th benign-validation percentile, UNSW-NB15.}
+\label{tab:unsw_nb15_p3_auroc}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Unseen class & proposed & plain\_ae & isolation\_forest \\
+\midrule
+Analysis & 0.873\textpm{}0.020 & 0.910\textpm{}0.025 & 0.312\textpm{}0.034 \\
+Backdoor & 0.860\textpm{}0.014 & 0.825\textpm{}0.027 & 0.496\textpm{}0.011 \\
+DoS & 0.905\textpm{}0.005 & 0.889\textpm{}0.006 & 0.688\textpm{}0.015 \\
+Exploits & 0.924\textpm{}0.005 & 0.918\textpm{}0.007 & 0.682\textpm{}0.017 \\
+Fuzzers & 0.765\textpm{}0.042 & 0.795\textpm{}0.020 & 0.529\textpm{}0.015 \\
+Generic & 0.970\textpm{}0.001 & 0.958\textpm{}0.006 & 0.926\textpm{}0.002 \\
+Reconnaissance & 0.800\textpm{}0.016 & 0.735\textpm{}0.058 & 0.523\textpm{}0.009 \\
+Shellcode & 0.761\textpm{}0.023 & 0.688\textpm{}0.033 & 0.604\textpm{}0.006 \\
+Worms & 0.897\textpm{}0.012 & 0.872\textpm{}0.011 & 0.755\textpm{}0.016 \\
+Macro avg & 0.862\textpm{}0.012 & 0.843\textpm{}0.014 & 0.613\textpm{}0.006 \\
+\bottomrule
+\end{tabular}
+\end{table}

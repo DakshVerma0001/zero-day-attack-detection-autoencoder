@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{False positive rate at the 95th benign-validation percentile, UNSW-NB15.}
+\label{tab:unsw_nb15_p3_fpr}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Unseen class & proposed & plain\_ae & isolation\_forest \\
+\midrule
+Analysis & 0.107\textpm{}0.004 & 0.096\textpm{}0.007 & 0.067\textpm{}0.006 \\
+Backdoor & 0.108\textpm{}0.003 & 0.096\textpm{}0.007 & 0.067\textpm{}0.006 \\
+DoS & 0.108\textpm{}0.003 & 0.096\textpm{}0.007 & 0.067\textpm{}0.006 \\
+Exploits & 0.108\textpm{}0.003 & 0.096\textpm{}0.007 & 0.067\textpm{}0.006 \\
+Fuzzers & 0.106\textpm{}0.006 & 0.096\textpm{}0.007 & 0.067\textpm{}0.006 \\
+Generic & 0.106\textpm{}0.005 & 0.096\textpm{}0.007 & 0.067\textpm{}0.006 \\
+Reconnaissance & 0.106\textpm{}0.005 & 0.096\textpm{}0.007 & 0.067\textpm{}0.006 \\
+Shellcode & 0.106\textpm{}0.005 & 0.096\textpm{}0.007 & 0.067\textpm{}0.006 \\
+Worms & 0.109\textpm{}0.004 & 0.096\textpm{}0.007 & 0.067\textpm{}0.006 \\
+Macro avg & 0.107\textpm{}0.004 & 0.096\textpm{}0.007 & 0.067\textpm{}0.006 \\
+\bottomrule
+\end{tabular}
+\end{table}

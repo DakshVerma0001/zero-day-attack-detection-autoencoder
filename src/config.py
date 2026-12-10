@@ -16,8 +16,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CONFIG_DIR = ROOT / "configs"
 CLEAN_DIR = ROOT / "data" / "clean"
 SPLIT_DIR = ROOT / "data" / "splits"
-RESULTS_DIR = ROOT / "results"
-FIGURES_DIR = ROOT / "figures"
+RESULTS_DIR = Path(os.environ.get("XTRIAGE_RESULTS_DIR", ROOT / "results"))
+FIGURES_DIR = Path(os.environ.get("XTRIAGE_FIGURES_DIR", ROOT / "figures"))
 
 
 @dataclass

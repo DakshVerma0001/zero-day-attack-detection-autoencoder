@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Detection rate at the 95th benign-validation percentile, CICIDS2017, mean\textpm{}std over seeds.}
+\label{tab:cicids2017_dr_p95}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Unseen class & random\_forest & xgboost & isolation\_forest & ocsvm & autoencoder & hindy\_ae & hindy\_ocsvm \\
+\midrule
+Botnet & 0.995\textpm{}0.007 & 0.897\textpm{}0.018 & 0.060\textpm{}0.000 & 0.060\textpm{}0.000 & 0.064\textpm{}0.004 & 0.061\textpm{}0.000 & 0.060\textpm{}0.000 \\
+BruteForce & 0.636\textpm{}0.120 & 0.643\textpm{}0.235 & 0.021\textpm{}0.041 & 0.571\textpm{}0.000 & 0.581\textpm{}0.003 & 0.436\textpm{}0.274 & 0.571\textpm{}0.000 \\
+DDoS & 1.000\textpm{}0.000 & 1.000\textpm{}0.000 & 0.007\textpm{}0.011 & 1.000\textpm{}0.000 & 0.985\textpm{}0.024 & 1.000\textpm{}0.000 & 1.000\textpm{}0.000 \\
+DoS & 0.997\textpm{}0.003 & 0.976\textpm{}0.010 & 0.084\textpm{}0.030 & 0.687\textpm{}0.062 & 0.752\textpm{}0.220 & 0.477\textpm{}0.135 & 0.564\textpm{}0.068 \\
+Heartbleed & 1.000\textpm{}0.000 & 1.000\textpm{}0.000 & 1.000\textpm{}0.000 & 1.000\textpm{}0.000 & 1.000\textpm{}0.000 & 1.000\textpm{}0.000 & 1.000\textpm{}0.000 \\
+Infiltration & 0.482\textpm{}0.062 & 0.903\textpm{}0.040 & 0.899\textpm{}0.004 & 0.941\textpm{}0.007 & 0.718\textpm{}0.227 & 0.958\textpm{}0.002 & 0.939\textpm{}0.009 \\
+PortScan & 0.997\textpm{}0.001 & 0.996\textpm{}0.002 & 0.907\textpm{}0.017 & 0.922\textpm{}0.005 & 0.973\textpm{}0.016 & 0.988\textpm{}0.003 & 0.925\textpm{}0.000 \\
+WebAttack & 0.978\textpm{}0.012 & 0.740\textpm{}0.376 & 0.197\textpm{}0.144 & 0.865\textpm{}0.000 & 0.454\textpm{}0.296 & 0.365\textpm{}0.340 & 0.865\textpm{}0.000 \\
+Macro avg & 0.885\textpm{}0.015 & 0.894\textpm{}0.023 & 0.397\textpm{}0.017 & 0.756\textpm{}0.007 & 0.691\textpm{}0.053 & 0.661\textpm{}0.050 & 0.740\textpm{}0.008 \\
+\bottomrule
+\end{tabular}
+\end{table}
