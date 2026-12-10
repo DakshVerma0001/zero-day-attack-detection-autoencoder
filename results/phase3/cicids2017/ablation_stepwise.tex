@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Ablation, macro average over unseen classes, CICIDS2017.}
+\label{tab:cicids2017_ablation}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Setting & AUROC & DR & FPR & Wins & p \\
+\midrule
+Plain AE (baseline) & 0.937\textpm{}0.011 & 0.664\textpm{}0.036 & 0.050\textpm{}0.000 & 0/8 & 1.000 \\
+Denoising AE & 0.938\textpm{}0.005 & 0.680\textpm{}0.069 & 0.050\textpm{}0.000 & 7/8 & 0.195 \\
+Variational AE & 0.956\textpm{}0.011 & 0.763\textpm{}0.041 & 0.050\textpm{}0.000 & 7/8 & 0.016 \\
+Mahalanobis score & 0.939\textpm{}0.006 & 0.672\textpm{}0.039 & 0.050\textpm{}0.000 & 6/8 & 0.109 \\
+IForest ensemble & 0.934\textpm{}0.005 & 0.636\textpm{}0.033 & 0.050\textpm{}0.001 & 5/8 & 1.000 \\
+Proposed (validation selected) & 0.958\textpm{}0.011 & 0.782\textpm{}0.083 & 0.050\textpm{}0.000 & 6/8 & 0.148 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{AUROC at the 95th benign-validation percentile, CICIDS2017.}
+\label{tab:cicids2017_p3_auroc}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Unseen class & proposed & plain\_ae & isolation\_forest \\
+\midrule
+Botnet & 0.807\textpm{}0.053 & 0.781\textpm{}0.029 & 0.754\textpm{}0.031 \\
+BruteForce & 0.986\textpm{}0.012 & 0.930\textpm{}0.016 & 0.868\textpm{}0.011 \\
+DDoS & 0.995\textpm{}0.002 & 0.980\textpm{}0.012 & 0.874\textpm{}0.014 \\
+DoS & 0.976\textpm{}0.009 & 0.926\textpm{}0.042 & 0.898\textpm{}0.015 \\
+Heartbleed & 0.998\textpm{}0.001 & 0.997\textpm{}0.002 & 0.993\textpm{}0.004 \\
+Infiltration & 0.947\textpm{}0.042 & 0.974\textpm{}0.006 & 0.973\textpm{}0.002 \\
+PortScan & 0.976\textpm{}0.020 & 0.986\textpm{}0.002 & 0.978\textpm{}0.003 \\
+WebAttack & 0.977\textpm{}0.004 & 0.920\textpm{}0.029 & 0.902\textpm{}0.008 \\
+Macro avg & 0.958\textpm{}0.011 & 0.937\textpm{}0.011 & 0.905\textpm{}0.004 \\
+\bottomrule
+\end{tabular}
+\end{table}

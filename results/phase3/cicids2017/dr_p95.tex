@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Detection rate at the 95th benign-validation percentile, CICIDS2017.}
+\label{tab:cicids2017_p3_dr}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Unseen class & proposed & plain\_ae & isolation\_forest \\
+\midrule
+Botnet & 0.063\textpm{}0.002 & 0.061\textpm{}0.001 & 0.060\textpm{}0.000 \\
+BruteForce & 0.915\textpm{}0.184 & 0.504\textpm{}0.106 & 0.017\textpm{}0.037 \\
+DDoS & 1.000\textpm{}0.000 & 0.929\textpm{}0.096 & 0.006\textpm{}0.010 \\
+DoS & 0.954\textpm{}0.047 & 0.474\textpm{}0.313 & 0.090\textpm{}0.029 \\
+Heartbleed & 1.000\textpm{}0.000 & 1.000\textpm{}0.000 & 1.000\textpm{}0.000 \\
+Infiltration & 0.634\textpm{}0.314 & 0.961\textpm{}0.008 & 0.898\textpm{}0.004 \\
+PortScan & 0.812\textpm{}0.228 & 0.973\textpm{}0.006 & 0.902\textpm{}0.019 \\
+WebAttack & 0.875\textpm{}0.000 & 0.413\textpm{}0.412 & 0.329\textpm{}0.320 \\
+Macro avg & 0.782\textpm{}0.083 & 0.664\textpm{}0.036 & 0.413\textpm{}0.038 \\
+\bottomrule
+\end{tabular}
+\end{table}
