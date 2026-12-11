@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Analyst effort, UNSW-NB15: share of alerts correctly labelled within a review budget (share of alerts reviewed), HDBSCAN clusters labelled by one review each.}
+\label{tab:unsw_nb15_effort}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Space & accuracy@2\% & accuracy@5\% & accuracy@10\% & accuracy@25\% \\
+\midrule
+SHAP + raw & 0.481 & 0.511 & 0.561 & 0.671 \\
+AE latent & 0.358 & 0.388 & 0.438 & 0.588 \\
+No clustering & 0.02 & 0.05 & 0.1 & 0.25 \\
+Raw & 0.463 & 0.493 & 0.543 & 0.678 \\
+Recon. error & 0.283 & 0.313 & 0.363 & 0.513 \\
+SHAP & 0.408 & 0.438 & 0.488 & 0.631 \\
+\bottomrule
+\end{tabular}
+\end{table}

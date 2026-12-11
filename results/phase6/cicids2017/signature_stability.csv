@@ -1,0 +1,9 @@
+class,seeds_with_family,mean_jaccard
+Botnet,5,0.19230519480519478
+BruteForce,5,0.33595238095238095
+DDoS,2,0.2222222222222222
+DoS,2,0.2
+False alarm,3,0.3185185185185185
+Infiltration,5,0.27332070707070705
+PortScan,5,0.2803341103341103
+WebAttack,5,0.31

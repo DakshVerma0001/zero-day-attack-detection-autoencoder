@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Analyst effort, CICIDS2017: share of alerts correctly labelled within a review budget (share of alerts reviewed), HDBSCAN clusters labelled by one review each.}
+\label{tab:cicids2017_effort}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Space & accuracy@2\% & accuracy@5\% & accuracy@10\% & accuracy@25\% \\
+\midrule
+SHAP + raw & 0.831 & 0.861 & 0.91 & 0.957 \\
+AE latent & 0.814 & 0.844 & 0.894 & 0.957 \\
+No clustering & 0.02 & 0.05 & 0.1 & 0.25 \\
+Raw & 0.791 & 0.821 & 0.871 & 0.974 \\
+Recon. error & 0.695 & 0.725 & 0.775 & 0.925 \\
+SHAP & 0.65 & 0.679 & 0.73 & 0.821 \\
+\bottomrule
+\end{tabular}
+\end{table}
