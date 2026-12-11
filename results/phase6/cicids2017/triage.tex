@@ -1,20 +1,24 @@
 \begin{table}[t]
 \centering
-\caption{Alert triage, CICIDS2017: clusters against the hidden attack labels, mean\textpm{}std over seeds. Noise: share of alerts HDBSCAN leaves unclustered. Reduction: alerts per item to review (clusters plus unclustered alerts).}
+\caption{Alert triage, CICIDS2017: clusters against the hidden attack labels, mean\textpm{}std over seeds. ARI, NMI, purity: clustered alerts; (all): every alert, unclustered ones as singletons. Noise: share of alerts HDBSCAN leaves unclustered. Reduction: alerts per item to review (clusters plus unclustered alerts).}
 \label{tab:cicids2017_triage}
 \small
-\begin{tabular}{lrrrrrrr}
+\begin{tabular}{lrrrrrrrrr}
 \toprule
-Method & Space & ARI & NMI & Purity & Clusters & Noise & Reduction \\
+Method & Space & ARI & NMI & Purity & ARI (all) & NMI (all) & Clusters & Noise & Reduction \\
 \midrule
-HDBSCAN & AE latent & 0.411\textpm{}0.070 & 0.684\textpm{}0.032 & 0.950\textpm{}0.017 & 42.6\textpm{}6.6 & 0.151\textpm{}0.013 & 6.2\textpm{}0.5 \\
-HDBSCAN & Raw features & 0.310\textpm{}0.037 & 0.664\textpm{}0.012 & 0.967\textpm{}0.007 & 54.4\textpm{}5.3 & 0.186\textpm{}0.013 & 5.0\textpm{}0.3 \\
-HDBSCAN & Recon. errors & 0.494\textpm{}0.049 & 0.736\textpm{}0.013 & 0.984\textpm{}0.006 & 32.8\textpm{}1.6 & 0.304\textpm{}0.020 & 3.2\textpm{}0.2 \\
-HDBSCAN & SHAP explanations & 0.615\textpm{}0.050 & 0.763\textpm{}0.020 & 0.840\textpm{}0.074 & 15.4\textpm{}2.5 & 0.237\textpm{}0.135 & 5.1\textpm{}2.2 \\
-k-means & AE latent & 0.446\textpm{}0.059 & 0.594\textpm{}0.040 & 0.762\textpm{}0.034 & 19.8\textpm{}0.4 & 0.000\textpm{}0.000 & 170.3\textpm{}14.2 \\
-k-means & Raw features & 0.486\textpm{}0.037 & 0.636\textpm{}0.020 & 0.806\textpm{}0.026 & 20.0\textpm{}0.0 & 0.000\textpm{}0.000 & 168.4\textpm{}11.3 \\
-k-means & Recon. errors & 0.104\textpm{}0.203 & 0.188\textpm{}0.252 & 0.299\textpm{}0.235 & 5.8\textpm{}7.4 & 0.000\textpm{}0.000 & 1222.4\textpm{}685.3 \\
-k-means & SHAP explanations & 0.505\textpm{}0.054 & 0.636\textpm{}0.027 & 0.795\textpm{}0.035 & 17.6\textpm{}1.9 & 0.000\textpm{}0.000 & 193.3\textpm{}24.3 \\
+HDBSCAN & SHAP explanations & 0.615\textpm{}0.050 & 0.763\textpm{}0.020 & 0.840\textpm{}0.074 & 0.468\textpm{}0.090 & 0.605\textpm{}0.054 & 15.4\textpm{}2.5 & 0.237\textpm{}0.135 & 5.1\textpm{}2.2 \\
+HDBSCAN & Raw features & 0.310\textpm{}0.037 & 0.664\textpm{}0.012 & 0.967\textpm{}0.007 & 0.222\textpm{}0.027 & 0.575\textpm{}0.010 & 54.4\textpm{}5.3 & 0.186\textpm{}0.013 & 5.0\textpm{}0.3 \\
+HDBSCAN & AE latent & 0.411\textpm{}0.070 & 0.684\textpm{}0.032 & 0.950\textpm{}0.017 & 0.323\textpm{}0.066 & 0.602\textpm{}0.030 & 42.6\textpm{}6.6 & 0.151\textpm{}0.013 & 6.2\textpm{}0.5 \\
+HDBSCAN & Recon. errors & 0.494\textpm{}0.049 & 0.736\textpm{}0.013 & 0.984\textpm{}0.006 & 0.313\textpm{}0.039 & 0.572\textpm{}0.013 & 32.8\textpm{}1.6 & 0.304\textpm{}0.020 & 3.2\textpm{}0.2 \\
+k-means & SHAP explanations & 0.505\textpm{}0.054 & 0.636\textpm{}0.027 & 0.795\textpm{}0.035 & 0.505\textpm{}0.054 & 0.636\textpm{}0.027 & 17.6\textpm{}1.9 & 0.000\textpm{}0.000 & 193.3\textpm{}24.3 \\
+k-means & Raw features & 0.486\textpm{}0.037 & 0.636\textpm{}0.020 & 0.806\textpm{}0.026 & 0.486\textpm{}0.037 & 0.636\textpm{}0.020 & 20.0\textpm{}0.0 & 0.000\textpm{}0.000 & 168.4\textpm{}11.3 \\
+k-means & AE latent & 0.446\textpm{}0.059 & 0.594\textpm{}0.040 & 0.762\textpm{}0.034 & 0.446\textpm{}0.059 & 0.594\textpm{}0.040 & 19.8\textpm{}0.4 & 0.000\textpm{}0.000 & 170.3\textpm{}14.2 \\
+k-means & Recon. errors & 0.104\textpm{}0.203 & 0.188\textpm{}0.252 & 0.299\textpm{}0.235 & 0.104\textpm{}0.203 & 0.188\textpm{}0.252 & 5.8\textpm{}7.4 & 0.000\textpm{}0.000 & 1222.4\textpm{}685.3 \\
+k-means, true k & SHAP explanations & 0.451\textpm{}0.121 & 0.596\textpm{}0.063 & 0.678\textpm{}0.090 & 0.451\textpm{}0.121 & 0.596\textpm{}0.063 & 9.0\textpm{}0.0 & 0.000\textpm{}0.000 & 374.3\textpm{}25.1 \\
+k-means, true k & Raw features & 0.471\textpm{}0.038 & 0.582\textpm{}0.025 & 0.625\textpm{}0.058 & 0.471\textpm{}0.038 & 0.582\textpm{}0.025 & 9.0\textpm{}0.0 & 0.000\textpm{}0.000 & 374.3\textpm{}25.1 \\
+k-means, true k & AE latent & 0.383\textpm{}0.084 & 0.527\textpm{}0.056 & 0.623\textpm{}0.067 & 0.383\textpm{}0.084 & 0.527\textpm{}0.056 & 9.0\textpm{}0.0 & 0.000\textpm{}0.000 & 374.3\textpm{}25.1 \\
+k-means, true k & Recon. errors & 0.265\textpm{}0.097 & 0.491\textpm{}0.078 & 0.496\textpm{}0.085 & 0.265\textpm{}0.097 & 0.491\textpm{}0.078 & 9.0\textpm{}0.0 & 0.000\textpm{}0.000 & 374.3\textpm{}25.1 \\
 \bottomrule
 \end{tabular}
 \end{table}

@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Insertion fidelity, macro average over unseen classes, UNSW-NB15. Rise: share of the alert's score recovered by putting its top-k values into its 5 nearest benign training flows; Alert: share of these flows above the threshold.}
+\label{tab:unsw_nb15_insertion}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Method & Rise@1 & Rise@3 & Rise@5 & Rise@10 & Alert@1 & Alert@3 & Alert@5 & Alert@10 \\
+\midrule
+SHAP & 0.277 & 0.653 & 1.127 & 1.613 & 0.553 & 0.684 & 0.819 & 0.953 \\
+LIME & 0.453 & 0.816 & 0.962 & 1.175 & 0.595 & 0.695 & 0.751 & 0.82 \\
+Recon. error & 0.625 & 1.068 & 1.231 & 1.323 & 0.634 & 0.869 & 0.926 & 0.977 \\
+Random & 0.142 & 0.373 & 0.575 & 0.957 & 0.513 & 0.59 & 0.655 & 0.783 \\
+\bottomrule
+\end{tabular}
+\end{table}

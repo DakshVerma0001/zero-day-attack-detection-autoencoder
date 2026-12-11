@@ -1,4 +1,4 @@
-Method,Drop@5,Flip@5,Seeds J,Reruns J,Noise J,Seconds
-SHAP,-0.043,0.028,0.384,0.774,0.795,0.029
-LIME,-0.101,0.007,0.417,0.721,0.37,0.112
-Recon. error,0.089,0.082,0.367,1.0,0.88,0.0
+Method,Drop@5,Flip@5,Rise@5,Seeds J,Reruns J,Noise J,Seconds
+SHAP,-0.043,0.028,1.612,0.384,0.774,0.795,0.029
+LIME,-0.101,0.007,1.268,0.417,0.721,0.37,0.112
+Recon. error,0.089,0.082,1.318,0.367,1.0,0.88,0.0

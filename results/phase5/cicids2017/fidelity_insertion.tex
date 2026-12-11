@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Insertion fidelity, macro average over unseen classes, CICIDS2017. Rise: share of the alert's score recovered by putting its top-k values into its 5 nearest benign training flows; Alert: share of these flows above the threshold.}
+\label{tab:cicids2017_insertion}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Method & Rise@1 & Rise@3 & Rise@5 & Rise@10 & Alert@1 & Alert@3 & Alert@5 & Alert@10 \\
+\midrule
+SHAP & 0.786 & 1.241 & 1.612 & 2.012 & 0.748 & 0.918 & 0.982 & 0.995 \\
+LIME & 0.482 & 1.012 & 1.268 & 1.544 & 0.659 & 0.748 & 0.831 & 0.944 \\
+Recon. error & 0.682 & 1.027 & 1.318 & 1.659 & 0.817 & 0.944 & 0.983 & 1.0 \\
+Random & 0.197 & 0.523 & 0.778 & 1.215 & 0.573 & 0.68 & 0.757 & 0.868 \\
+\bottomrule
+\end{tabular}
+\end{table}
