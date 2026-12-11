@@ -1,0 +1,11 @@
+dataset,claim,holds,value
+UNSW-NB15,Proposed AE beats plain AE (AUROC),True,0.01841042412376448
+UNSW-NB15,SHAP insertion beats random features (Rise@5),True,0.5516885664655515
+UNSW-NB15,SHAP more stable than LIME across explainer reruns,True,0.372
+UNSW-NB15,SHAP faster than LIME,True,3.310344827586207
+UNSW-NB15,"SHAP space has the highest mean ARI (HDBSCAN, all alerts)",True,0.04493294717888981
+CICIDS2017,Proposed AE beats plain AE (AUROC),True,0.021051353350007074
+CICIDS2017,SHAP insertion beats random features (Rise@5),True,0.8347278234692566
+CICIDS2017,SHAP more stable than LIME across explainer reruns,True,0.05300000000000005
+CICIDS2017,SHAP faster than LIME,True,3.862068965517241
+CICIDS2017,"SHAP space has the highest mean ARI (HDBSCAN, all alerts)",True,0.14475052743160138

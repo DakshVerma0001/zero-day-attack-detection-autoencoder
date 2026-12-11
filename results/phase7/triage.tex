@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\caption{Alert triage across datasets. ARI and NMI over all alerts (unclustered alerts count as clusters of one), mean\textpm{}std over seeds. Reduction: alerts per item to review.}
+\label{tab:triage}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Dataset & Method & Space & ARI & NMI & Noise & Reduction \\
+\midrule
+UNSW-NB15 & HDBSCAN & AE latent & 0.104\textpm{}0.036 & 0.405\textpm{}0.013 & 0.50\textpm{}0.07 & 2.0\textpm{}0.3 \\
+UNSW-NB15 & HDBSCAN & Raw & 0.145\textpm{}0.083 & 0.397\textpm{}0.020 & 0.30\textpm{}0.09 & 3.5\textpm{}1.3 \\
+UNSW-NB15 & HDBSCAN & Recon. error & 0.075\textpm{}0.008 & 0.405\textpm{}0.008 & 0.63\textpm{}0.03 & 1.6\textpm{}0.1 \\
+UNSW-NB15 & HDBSCAN & SHAP & 0.190\textpm{}0.013 & 0.372\textpm{}0.011 & 0.28\textpm{}0.05 & 3.6\textpm{}0.7 \\
+UNSW-NB15 & k-means, true k & AE latent & 0.111\textpm{}0.010 & 0.226\textpm{}0.012 & 0.00\textpm{}0.00 & 314.4\textpm{}3.4 \\
+UNSW-NB15 & k-means, true k & Raw & 0.149\textpm{}0.018 & 0.254\textpm{}0.007 & 0.00\textpm{}0.00 & 314.4\textpm{}3.4 \\
+UNSW-NB15 & k-means, true k & Recon. error & 0.074\textpm{}0.030 & 0.209\textpm{}0.044 & 0.00\textpm{}0.00 & 314.4\textpm{}3.4 \\
+UNSW-NB15 & k-means, true k & SHAP & 0.179\textpm{}0.018 & 0.250\textpm{}0.027 & 0.00\textpm{}0.00 & 314.4\textpm{}3.4 \\
+CICIDS2017 & HDBSCAN & AE latent & 0.323\textpm{}0.066 & 0.602\textpm{}0.030 & 0.15\textpm{}0.01 & 6.2\textpm{}0.5 \\
+CICIDS2017 & HDBSCAN & Raw & 0.222\textpm{}0.027 & 0.575\textpm{}0.010 & 0.19\textpm{}0.01 & 5.0\textpm{}0.3 \\
+CICIDS2017 & HDBSCAN & Recon. error & 0.313\textpm{}0.039 & 0.572\textpm{}0.013 & 0.30\textpm{}0.02 & 3.2\textpm{}0.2 \\
+CICIDS2017 & HDBSCAN & SHAP & 0.468\textpm{}0.090 & 0.605\textpm{}0.054 & 0.24\textpm{}0.14 & 5.1\textpm{}2.2 \\
+CICIDS2017 & k-means, true k & AE latent & 0.383\textpm{}0.084 & 0.527\textpm{}0.056 & 0.00\textpm{}0.00 & 374.3\textpm{}25.1 \\
+CICIDS2017 & k-means, true k & Raw & 0.471\textpm{}0.038 & 0.582\textpm{}0.025 & 0.00\textpm{}0.00 & 374.3\textpm{}25.1 \\
+CICIDS2017 & k-means, true k & Recon. error & 0.265\textpm{}0.097 & 0.491\textpm{}0.078 & 0.00\textpm{}0.00 & 374.3\textpm{}25.1 \\
+CICIDS2017 & k-means, true k & SHAP & 0.451\textpm{}0.121 & 0.596\textpm{}0.063 & 0.00\textpm{}0.00 & 374.3\textpm{}25.1 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\caption{Zero-day detection, macro average over leave-one-attack-out classes, mean\textpm{}std over seeds, threshold at the 95th percentile of benign validation scores.}
+\label{tab:detector}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Dataset & Model & Seeds & AUROC & AUPRC & DR & FPR & F1 \\
+\midrule
+CICIDS2017 & One-class SVM & 4 & 0.828\textpm{}0.003 & 0.273\textpm{}0.009 & 0.756\textpm{}0.007 & 0.049\textpm{}0.000 & 0.291\textpm{}0.006 \\
+CICIDS2017 & Hindy OCSVM & 4 & 0.826\textpm{}0.005 & 0.247\textpm{}0.004 & 0.740\textpm{}0.008 & 0.049\textpm{}0.000 & 0.280\textpm{}0.007 \\
+CICIDS2017 & Hindy AE & 4 & 0.938\textpm{}0.005 & 0.332\textpm{}0.011 & 0.661\textpm{}0.050 & 0.050\textpm{}0.000 & 0.263\textpm{}0.010 \\
+CICIDS2017 & Random forest (supervised) & 4 & 0.939\textpm{}0.007 & 0.442\textpm{}0.015 & 0.885\textpm{}0.015 & 0.025\textpm{}0.000 & 0.367\textpm{}0.007 \\
+CICIDS2017 & XGBoost (supervised) & 4 & 0.980\textpm{}0.001 & 0.432\textpm{}0.015 & 0.894\textpm{}0.023 & 0.050\textpm{}0.000 & 0.320\textpm{}0.009 \\
+CICIDS2017 & Isolation Forest & 5 & 0.905\textpm{}0.004 & 0.187\textpm{}0.010 & 0.413\textpm{}0.038 & 0.050\textpm{}0.000 & 0.072\textpm{}0.006 \\
+CICIDS2017 & Plain AE & 5 & 0.937\textpm{}0.011 & 0.271\textpm{}0.035 & 0.664\textpm{}0.036 & 0.050\textpm{}0.000 & 0.257\textpm{}0.038 \\
+CICIDS2017 & Proposed AE & 5 & 0.958\textpm{}0.011 & 0.355\textpm{}0.039 & 0.782\textpm{}0.083 & 0.050\textpm{}0.000 & 0.312\textpm{}0.022 \\
+CICIDS2017 & Oracle selection & 5 & 0.988\textpm{}0.002 & 0.472\textpm{}0.020 & 0.926\textpm{}0.047 & 0.050\textpm{}0.001 & 0.337\textpm{}0.003 \\
+UNSW-NB15 & One-class SVM & 2 & 0.527\textpm{}0.003 & 0.140\textpm{}0.001 & 0.193\textpm{}0.005 & 0.078\textpm{}0.003 & 0.120\textpm{}0.001 \\
+UNSW-NB15 & Hindy OCSVM & 2 & 0.548\textpm{}0.000 & 0.139\textpm{}0.002 & 0.185\textpm{}0.010 & 0.079\textpm{}0.006 & 0.116\textpm{}0.003 \\
+UNSW-NB15 & Hindy AE & 2 & 0.717\textpm{}0.004 & 0.145\textpm{}0.026 & 0.276\textpm{}0.009 & 0.082\textpm{}0.004 & 0.172\textpm{}0.007 \\
+UNSW-NB15 & Random forest (supervised) & 2 & 0.928\textpm{}0.002 & 0.355\textpm{}0.003 & 0.894\textpm{}0.001 & 0.180\textpm{}0.004 & 0.271\textpm{}0.005 \\
+UNSW-NB15 & XGBoost (supervised) & 2 & 0.911\textpm{}0.003 & 0.436\textpm{}0.007 & 0.810\textpm{}0.004 & 0.186\textpm{}0.004 & 0.255\textpm{}0.006 \\
+UNSW-NB15 & Isolation Forest & 5 & 0.613\textpm{}0.006 & 0.130\textpm{}0.003 & 0.162\textpm{}0.014 & 0.067\textpm{}0.006 & 0.112\textpm{}0.007 \\
+UNSW-NB15 & Plain AE & 5 & 0.843\textpm{}0.014 & 0.219\textpm{}0.009 & 0.499\textpm{}0.027 & 0.096\textpm{}0.007 & 0.239\textpm{}0.004 \\
+UNSW-NB15 & Proposed AE & 5 & 0.862\textpm{}0.012 & 0.225\textpm{}0.008 & 0.525\textpm{}0.056 & 0.107\textpm{}0.004 & 0.239\textpm{}0.017 \\
+UNSW-NB15 & Oracle selection & 5 & 0.893\textpm{}0.003 & 0.259\textpm{}0.007 & 0.666\textpm{}0.025 & 0.105\textpm{}0.003 & 0.277\textpm{}0.008 \\
+\bottomrule
+\end{tabular}
+\end{table}
