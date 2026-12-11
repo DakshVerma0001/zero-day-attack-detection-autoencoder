@@ -33,12 +33,16 @@ def kendall(a: np.ndarray, b: np.ndarray) -> np.ndarray:
 
 
 def deletion_scores(f, X: np.ndarray, ranking: np.ndarray, fill: np.ndarray, ks: np.ndarray) -> np.ndarray:
-    """Score of every row after replacing its first k ranked features by ``fill``, for each k."""
+    """Score of every row after replacing its first k ranked features by ``fill``, for each k.
+
+    ``fill`` is one reference vector or one reference row per input row (e.g. its nearest benign flow).
+    """
+    fill = np.broadcast_to(fill, X.shape)
     rows = np.arange(len(X))[:, None]
     out = np.empty((len(X), len(ks)))
     for i, k in enumerate(ks):
         masked = X.copy()
         cols = ranking[:, :k]
-        masked[rows, cols] = fill[cols]
+        masked[rows, cols] = fill[rows, cols]
         out[:, i] = f.predict(masked)
     return out

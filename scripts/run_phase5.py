@@ -1,8 +1,10 @@
 """Phase 5: explanation quality (fidelity, stability, agreement, sanity) after Warnecke et al. (2020).
 
-* Fidelity: replace the top-k features of each alert by their benign training mean and measure how
-  far the anomaly score falls (normalised so 1 = back to the median benign score) and how many
-  alerts drop below the threshold, against k random features.
+* Fidelity: replace the top-k features of each alert by the values of its nearest benign training
+  flows and measure how far the anomaly score falls (normalised so 1 = back to the median benign
+  score) and how many alerts drop below the threshold, against k random features. Replacement by
+  the benign mean is also reported: it creates value combinations no benign flow has (fractional
+  one-hot columns, means of near-binary features), which the detector itself flags as anomalous.
 * Stability: top-k overlap (Jaccard) across the five detector seeds, across explainer reruns on one
   detector, and under small Gaussian noise on the numeric features.
 * Agreement: Kendall's tau and top-k overlap between methods.
@@ -22,6 +24,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from sklearn.neighbors import NearestNeighbors
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
@@ -35,21 +38,23 @@ from src.utils.plotting import DOUBLE_COL, SERIES, save_figure, use_paper_style 
 
 METHODS = ["shap", "lime", "recon"]
 LABELS = {"shap": "SHAP", "lime": "LIME", "recon": "Recon. error", "random": "Random"}
-PARTS = ("fidelity", "stability", "agreement", "sanity")
+PARTS = ("deletion", "stability", "agreement", "sanity")
 
 
-def fidelity(f, X, z, fill, threshold, benign_level, p5, rng) -> pd.DataFrame:
+def fidelity(f, X, z, fills, threshold, benign_level, p5, rng) -> pd.DataFrame:
     base = f.predict(X)
     span = np.maximum(base - benign_level, 1e-9)[None, :, None]
     ks = np.arange(p5["max_k"] + 1)
     rankings = {m: [order(z[m])] for m in METHODS}
     rankings["random"] = [np.argsort(rng.random(X.shape), axis=1) for _ in range(p5["random_draws"])]
     rows = []
-    for method, draws in rankings.items():
-        scores = np.stack([deletion_scores(f, X, r, fill, ks) for r in draws])
-        drop = ((base[None, :, None] - scores) / span).mean(axis=(0, 1))
-        flip = (scores <= threshold).mean(axis=(0, 1))
-        rows += [{"method": method, "k": int(k), "score_drop": d, "flip_rate": r} for k, d, r in zip(ks, drop, flip)]
+    for reference, references in fills.items():
+        for method, draws in rankings.items():
+            scores = np.stack([deletion_scores(f, X, r, fill, ks) for r in draws for fill in references])
+            drop = ((base[None, :, None] - scores) / span).mean(axis=(0, 1))
+            flip = (scores <= threshold).mean(axis=(0, 1))
+            rows += [{"reference": reference, "method": method, "k": int(k), "score_drop": d, "flip_rate": r}
+                     for k, d, r in zip(ks, drop, flip)]
     return pd.DataFrame(rows)
 
 
@@ -97,7 +102,11 @@ def evaluate(cfg, p4, p5, out: Path) -> None:
     ctx = {"reference": cfg.seeds[0], "phase3": RESULTS_DIR / "phase3" / cfg.dataset,
            "phase4": RESULTS_DIR / "phase4" / cfg.dataset}
     files = sorted(ctx["phase4"].glob(f"seed{ctx['reference']}_*.npz"))
-    todo = [p for p in files if not all((out / "parts" / f"{p.stem.split('_', 1)[1]}_{x}.csv").exists() for x in PARTS)]
+    def missing(path):
+        k = path.stem.split("_", 1)[1]
+        return [x for x in PARTS if not (out / "parts" / f"{k}_{x}.csv").exists()]
+
+    todo = [p for p in files if missing(p)]
     if not todo:
         return
     data = next(iter_seeds(cfg, [ctx["reference"]]))
@@ -105,6 +114,9 @@ def evaluate(cfg, p4, p5, out: Path) -> None:
     benign = data.labels == cfg.benign_label
     X_train, X_val = data.X[(role == "train") & benign], data.X[(role == "val") & benign]
     fill = X_train.mean(axis=0)
+    rng = np.random.default_rng(0)
+    pool = X_train[rng.choice(len(X_train), min(len(X_train), p5["neighbour_pool"]), replace=False)]
+    neighbours = NearestNeighbors(n_neighbors=p5["neighbours"]).fit(pool)
     ctx["names"] = data.preprocessor.feature_names
     numeric = np.array(["=" not in n for n in ctx["names"]], dtype=np.float32)
     (out / "parts").mkdir(parents=True, exist_ok=True)
@@ -114,14 +126,17 @@ def evaluate(cfg, p4, p5, out: Path) -> None:
         f = load_scorer(ctx["phase3"], ctx["reference"], str(z["variant"]))
         val_scores = f.predict(X_val)
         threshold = np.percentile(val_scores, p4["threshold_percentile"])
+        idx = neighbours.kneighbors(z["X"], return_distance=False)
+        fills = {"nearest_benign": [pool[idx[:, i]] for i in range(idx.shape[1])], "benign_mean": [fill]}
         rng = np.random.default_rng(0)
-        frames = {
-            "fidelity": fidelity(f, z["X"], z, fill, threshold, np.median(val_scores), p5, rng),
-            "stability": stability(k, z, f, X_train, numeric, ctx, p4, p5, rng),
-            "agreement": agreement(z, p5),
-            "sanity": sanity(z, fill, ctx["names"], p5),
+        jobs = {
+            "deletion": lambda: fidelity(f, z["X"], z, fills, threshold, np.median(val_scores), p5, rng),
+            "stability": lambda: stability(k, z, f, X_train, numeric, ctx, p4, p5, rng),
+            "agreement": lambda: agreement(z, p5),
+            "sanity": lambda: sanity(z, fill, ctx["names"], p5),
         }
-        for part, frame in frames.items():
+        for part in missing(path):
+            frame = jobs[part]()
             frame.assign(unseen_class=k, n_alerts=len(z["X"])).to_csv(out / "parts" / f"{k}_{part}.csv", index=False)
         print(f"{k}: done", flush=True)
 
@@ -135,15 +150,19 @@ def report(cfg, p4, p5, out: Path) -> None:
         frame.to_csv(out / f"{name}.csv", index=False)
 
     name = cfg.dataset.upper().replace("_", "-")
-    curve = fid.groupby(["method", "k"])[["score_drop", "flip_rate"]].mean().reset_index()
-    at = curve[curve["k"].isin(p5["report_k"])]
-    table = at.pivot(index="method", columns="k", values="score_drop").add_prefix("Drop@")
-    table = table.join(at.pivot(index="method", columns="k", values="flip_rate").add_prefix("Flip@"))
-    table = table.loc[METHODS + ["random"]].rename(index=LABELS).round(3).reset_index().rename(columns={"method": "Method"})
-    write_latex_table(table, out / "fidelity.tex",
-                      f"Deletion fidelity, macro average over unseen classes, {name}. Drop: share of the "
-                      "anomaly score removed by replacing the top-k features with benign means; Flip: share of alerts "
-                      "falling below the threshold.", f"tab:{cfg.dataset}_fidelity")
+    curves = fid.groupby(["reference", "method", "k"])[["score_drop", "flip_rate"]].mean().reset_index()
+    describe = {"nearest_benign": f"the values of the {p5['neighbours']} nearest benign training flows",
+                "benign_mean": "the benign training mean"}
+    for reference in p5["references"]:
+        at = curves[(curves["reference"] == reference) & curves["k"].isin(p5["report_k"])]
+        table = at.pivot(index="method", columns="k", values="score_drop").add_prefix("Drop@")
+        table = table.join(at.pivot(index="method", columns="k", values="flip_rate").add_prefix("Flip@"))
+        table = table.loc[METHODS + ["random"]].rename(index=LABELS).round(3).reset_index().rename(columns={"method": "Method"})
+        write_latex_table(table, out / f"fidelity_{reference}.tex",
+                          f"Deletion fidelity, macro average over unseen classes, {name}. Drop: share of the anomaly "
+                          f"score removed by replacing the top-k features with {describe[reference]}; Flip: share of "
+                          "alerts falling below the threshold.", f"tab:{cfg.dataset}_fidelity_{reference}")
+    curve = curves[curves["reference"] == p5["references"][0]]
 
     timing = pd.read_csv(RESULTS_DIR / "phase4" / cfg.dataset / "timing.csv").groupby("method")["seconds_per_flow"].mean()
     stab_wide = stab.groupby(["method", "kind"])["jaccard"].mean().unstack()
@@ -181,7 +200,7 @@ def report(cfg, p4, p5, out: Path) -> None:
             c = curve[curve["method"] == method]
             ax.plot(c["k"], c[column], color=SERIES[i] if method != "random" else "#888888",
                     linestyle="--" if method == "random" else "-", label=LABELS[method])
-        ax.set_xlabel("Features replaced by benign mean (k)")
+        ax.set_xlabel("Features replaced by nearest-benign values (k)")
         ax.set_ylabel(label)
     axes[0].legend(frameon=False)
     save_figure(fig, FIGURES_DIR / "phase5" / f"{cfg.dataset}_deletion")
