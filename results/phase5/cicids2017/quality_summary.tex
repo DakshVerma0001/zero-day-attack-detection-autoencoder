@@ -1,15 +1,15 @@
 \begin{table}[t]
 \centering
-\caption{Explanation quality, macro average over unseen classes, CICIDS2017. Random deletion: Drop@5 = -0.574, Flip@5 = 0.000. J: top-5 Jaccard.}
+\caption{Explanation quality, macro average over unseen classes, CICIDS2017. Random deletion: Drop@5 = -0.063, Flip@5 = 0.005. J: top-5 Jaccard.}
 \label{tab:cicids2017_quality}
 \small
 \begin{tabular}{lrrrrrr}
 \toprule
 Method & Drop@5 & Flip@5 & Seeds J & Reruns J & Noise J & Seconds \\
 \midrule
-SHAP & -0.959 & 0.0 & 0.384 & 0.774 & 0.795 & 0.029 \\
-LIME & -0.986 & 0.0 & 0.417 & 0.721 & 0.37 & 0.112 \\
-Recon. error & -0.257 & 0.008 & 0.367 & 1.0 & 0.88 & 0.0 \\
+SHAP & -0.043 & 0.028 & 0.384 & 0.774 & 0.795 & 0.029 \\
+LIME & -0.101 & 0.007 & 0.417 & 0.721 & 0.37 & 0.112 \\
+Recon. error & 0.089 & 0.082 & 0.367 & 1.0 & 0.88 & 0.0 \\
 \bottomrule
 \end{tabular}
 \end{table}

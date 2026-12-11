@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Deletion fidelity, macro average over unseen classes, CICIDS2017. Drop: share of the anomaly score removed by replacing the top-k features with the values of the 5 nearest benign training flows; Flip: share of alerts falling below the threshold.}
+\label{tab:cicids2017_fidelity_nearest_benign}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Method & Drop@1 & Drop@3 & Drop@5 & Drop@10 & Flip@1 & Flip@3 & Flip@5 & Flip@10 \\
+\midrule
+SHAP & 0.029 & -0.0 & -0.043 & -0.049 & 0.022 & 0.035 & 0.028 & 0.032 \\
+LIME & -0.056 & -0.081 & -0.101 & -0.081 & 0.009 & 0.015 & 0.007 & 0.011 \\
+Recon. error & 0.008 & 0.107 & 0.089 & 0.063 & 0.042 & 0.066 & 0.082 & 0.109 \\
+Random & -0.014 & -0.04 & -0.063 & -0.105 & 0.002 & 0.004 & 0.005 & 0.008 \\
+\bottomrule
+\end{tabular}
+\end{table}

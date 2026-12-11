@@ -1,0 +1,103 @@
+cluster,size,dominant_label,dominant_share,signature,seed
+0,16,DoS,0.25,"ct_dst_sport_ltm up, dur up, proto=ospf up",0
+1,25,False alarm,0.52,"is_ftp_login up, djit up, synack up",0
+2,25,Exploits,0.84,"service=ftp-data up, tcprtt up, ackdat up",0
+3,56,Exploits,0.5,"ct_dst_sport_ltm up, proto=__other__ up, dload down",0
+4,33,False alarm,1.0,"ct_dst_sport_ltm up, dur up, dwin down",0
+5,44,Exploits,0.5454545454545454,"service=__other__ up, dur up, dpkts up",0
+6,20,False alarm,1.0,"dload down, dwin down, state=req up",0
+7,48,False alarm,0.7083333333333334,"dwin down, sbytes down, swin down",0
+8,442,Generic,0.9796380090497736,"ct_dst_sport_ltm up, dload down, state=int up",0
+9,77,Fuzzers,0.5064935064935064,"dload down, state=int up, dwin down",0
+10,19,False alarm,1.0,"tcprtt up, ackdat up, synack up",0
+11,139,Exploits,0.5683453237410072,"service=smtp up, ackdat up, tcprtt up",0
+12,108,Fuzzers,0.6388888888888888,"ackdat up, tcprtt up, synack up",0
+13,652,Reconnaissance,0.2852760736196319,"ct_flw_http_mthd up, trans_depth up, response_body_len up",0
+14,18,False alarm,1.0,"ct_flw_http_mthd up, trans_depth up, response_body_len up",0
+15,17,Fuzzers,0.3529411764705882,"dur up, spkts up, sloss up",0
+16,30,Fuzzers,0.6,"ct_dst_sport_ltm up, dinpkt up, tcprtt up",0
+17,447,Reconnaissance,0.3624161073825503,"ackdat up, tcprtt up, dinpkt up",0
+18,103,Reconnaissance,0.3106796116504854,"ackdat up, tcprtt up, synack up",0
+0,47,DoS,0.5319148936170213,"ct_dst_sport_ltm up, dload down, proto=__other__ up",1
+1,20,Exploits,0.4,"is_ftp_login up, dur up, ackdat up",1
+2,63,Exploits,0.6190476190476191,"service=__other__ up, ackdat up, service=- down",1
+3,24,Exploits,0.7083333333333334,"service=ftp-data up, sbytes down, dwin up",1
+4,27,False alarm,1.0,"dload down, sbytes down, dwin down",1
+5,34,False alarm,0.8235294117647058,"ct_dst_sport_ltm up, dur up, state=req up",1
+6,26,Fuzzers,0.6153846153846154,"ct_dst_sport_ltm up, dinpkt up, sinpkt up",1
+7,151,Fuzzers,0.5298013245033113,"service=ftp up, ackdat up, synack up",1
+8,18,DoS,0.8333333333333334,"dur up, spkts up, dpkts up",1
+9,54,False alarm,0.5555555555555556,"sbytes down, dwin down, dbytes down",1
+10,155,DoS,0.4580645161290322,"service=smtp up, ackdat up, dinpkt up",1
+11,19,Fuzzers,1.0,"dload down, ct_srv_dst up, state=int up",1
+12,433,Generic,0.9607390300230948,"ct_dst_sport_ltm up, dload down, rate up",1
+13,328,Reconnaissance,0.3902439024390244,"dload down, state=int up, rate up",1
+14,40,False alarm,0.375,"spkts up, smean up, sloss up",1
+15,20,Fuzzers,0.65,"ct_dst_sport_ltm up, dur up, ackdat up",1
+16,637,Reconnaissance,0.3092621664050236,"ct_flw_http_mthd up, trans_depth up, response_body_len up",1
+17,226,Exploits,0.3185840707964602,"ackdat up, dbytes up, tcprtt up",1
+18,182,Reconnaissance,0.3626373626373626,"service=http up, dbytes down, ackdat up",1
+0,18,Fuzzers,0.2777777777777778,"ct_dst_sport_ltm up, proto=ospf up, dwin down",2
+1,25,Exploits,0.52,"is_ftp_login up, ackdat up, synack up",2
+2,16,False alarm,1.0,"tcprtt up, dinpkt down, state=con up",2
+3,25,Exploits,0.8,"service=ftp-data up, ackdat up, dwin up",2
+4,16,False alarm,0.375,"state=fin down, state=con up, dwin up",2
+5,60,DoS,0.4666666666666667,"ct_dst_sport_ltm up, proto=__other__ up, dload down",2
+6,25,False alarm,1.0,"dload down, dwin down, state=req up",2
+7,56,Exploits,0.5535714285714286,"service=__other__ up, dwin up, service=- down",2
+8,27,False alarm,1.0,"ct_dst_sport_ltm up, dwin down, dur up",2
+9,17,Fuzzers,0.7058823529411765,"dur up, dwin down, dpkts down",2
+10,611,Generic,0.7184942716857611,"ct_dst_sport_ltm up, dload down, state=int up",2
+11,40,False alarm,0.725,"sbytes down, dwin down, service=dns down",2
+12,22,Fuzzers,0.7727272727272727,"ct_dst_sport_ltm up, sinpkt up, dinpkt up",2
+13,18,Reconnaissance,0.8888888888888888,"dbytes down, dinpkt up, dwin up",2
+14,162,Exploits,0.4506172839506173,"service=smtp up, smean up, spkts up",2
+15,154,Fuzzers,0.7272727272727273,"service=ftp up, ackdat up, synack up",2
+16,29,Fuzzers,0.8275862068965517,"smean up, ackdat up, service=http up",2
+17,336,Reconnaissance,0.2291666666666666,"ackdat up, dbytes down, service=http up",2
+18,19,Fuzzers,0.5789473684210527,"dur up, ackdat up, synack up",2
+19,21,Fuzzers,0.8571428571428571,"ct_dst_sport_ltm up, dur up, dbytes down",2
+20,19,Fuzzers,0.8947368421052632,"ct_dst_sport_ltm up, ackdat up, dur up",2
+21,253,Reconnaissance,0.6719367588932806,"ct_flw_http_mthd up, trans_depth up, dmean down",2
+22,20,Fuzzers,0.55,"smean up, trans_depth up, ct_flw_http_mthd up",2
+23,21,False alarm,0.9523809523809524,"ct_flw_http_mthd up, ct_dst_sport_ltm up, response_body_len up",2
+24,89,DoS,0.4606741573033708,"response_body_len up, ct_flw_http_mthd up, trans_depth up",2
+0,40,DoS,0.5,"dload down, ct_dst_sport_ltm up, proto=__other__ up",3
+1,22,Exploits,0.5909090909090909,"is_ftp_login up, ackdat up, sload down",3
+2,19,False alarm,1.0,"tcprtt up, dinpkt down, state=con up",3
+3,25,Exploits,0.8,"service=ftp-data up, dwin up, tcprtt up",3
+4,32,False alarm,0.65625,"state=fin down, state=con up, dwin up",3
+5,58,Exploits,0.6551724137931034,"service=__other__ up, service=- down, dwin up",3
+6,38,Fuzzers,0.7368421052631579,"dinpkt up, ct_dst_sport_ltm up, sinpkt up",3
+7,34,False alarm,0.7352941176470589,"dur up, dwin down, sinpkt up",3
+8,33,False alarm,1.0,"dload down, dwin down, state=req up",3
+9,66,Reconnaissance,0.6818181818181818,"dload down, sload up, rate up",3
+10,36,False alarm,0.8055555555555556,"dwin down, sbytes down, service=dns down",3
+11,373,Generic,0.9946380697050938,"ct_dst_sport_ltm up, dload down, rate up",3
+12,22,Generic,0.6818181818181818,"dload down, dwin down, state=int up",3
+13,153,Fuzzers,0.6797385620915033,"service=ftp up, synack up, tcprtt up",3
+14,148,Exploits,0.4662162162162162,"service=smtp up, sloss up, ackdat up",3
+15,173,Fuzzers,0.3236994219653179,"service=http up, tcprtt up, ackdat up",3
+16,16,Fuzzers,0.875,"dur up, ct_dst_sport_ltm up, dloss down",3
+17,575,DoS,0.2817391304347826,"trans_depth up, response_body_len up, ct_flw_http_mthd up",3
+18,370,Reconnaissance,0.3864864864864865,"ackdat up, dwin up, dbytes down",3
+19,18,Fuzzers,0.6666666666666666,"ct_dst_sport_ltm up, synack up, tcprtt up",3
+0,23,Exploits,0.5217391304347826,"service=ftp-data up, dwin up, dbytes down",4
+1,42,DoS,0.5476190476190477,"ct_dst_sport_ltm up, proto=__other__ up, dload down",4
+2,28,False alarm,0.7142857142857143,"state=fin down, state=con up, dwin up",4
+3,16,False alarm,1.0,"dwin down, dload down, ct_dst_src_ltm up",4
+4,48,Exploits,0.6041666666666666,"service=__other__ up, dwin up, service=- down",4
+5,19,Fuzzers,0.7368421052631579,"dur up, sload down, state=int up",4
+6,50,False alarm,0.72,"dwin down, sbytes down, swin down",4
+7,39,Reconnaissance,0.4871794871794871,"dload down, state=int up, rate up",4
+8,427,Generic,0.9601873536299764,"ct_dst_sport_ltm up, dload down, service=dns up",4
+9,23,Generic,0.9565217391304348,"dload down, dwin down, service=dns up",4
+10,158,Fuzzers,0.6265822784810127,"service=ftp up, ackdat up, synack up",4
+11,719,Reconnaissance,0.2698191933240612,"ct_flw_http_mthd up, trans_depth up, response_body_len up",4
+12,135,Exploits,0.5777777777777777,"service=smtp up, dwin up, synack up",4
+13,23,Fuzzers,0.6956521739130435,"ct_dst_sport_ltm up, dinpkt up, ackdat up",4
+14,19,Fuzzers,0.8421052631578947,"ct_dst_sport_ltm up, ackdat up, synack up",4
+15,114,Reconnaissance,0.3508771929824561,"service=http up, dbytes down, ackdat up",4
+16,15,Fuzzers,0.9333333333333332,"service=http up, ackdat up, synack up",4
+17,37,Exploits,0.3783783783783784,"ackdat up, tcprtt up, synack up",4
+18,172,Reconnaissance,0.686046511627907,"dbytes down, dinpkt up, dwin up",4

@@ -30,8 +30,19 @@ def purity(truth: np.ndarray, pred: np.ndarray) -> float:
     return sum(np.unique(truth[pred == c], return_counts=True)[1].max() for c in np.unique(pred)) / len(truth)
 
 
+def singletons(pred: np.ndarray) -> np.ndarray:
+    """Noise points as clusters of one: an analyst still has to look at each of them."""
+    out = pred.copy()
+    noise = out < 0
+    out[noise] = out.max(initial=-1) + 1 + np.arange(noise.sum())
+    return out
+
+
 def score(truth: np.ndarray, pred: np.ndarray) -> dict:
-    """Agreement with the hidden attack labels; HDBSCAN noise points are left out and counted separately."""
+    """Agreement with the hidden attack labels on clustered alerts, and on all alerts with noise as singletons.
+
+    Scoring clustered alerts only favours spaces that leave more alerts unclustered.
+    """
     kept = pred >= 0
     n_clusters = len(np.unique(pred[kept]))
     noise = int((~kept).sum())
@@ -39,9 +50,10 @@ def score(truth: np.ndarray, pred: np.ndarray) -> dict:
                "reduction": len(pred) / max(n_clusters + noise, 1)}
     if n_clusters < 1:
         return {**metrics, "ari": np.nan, "nmi": np.nan, "purity": np.nan}
-    t, p = truth[kept], pred[kept]
+    t, p, a = truth[kept], pred[kept], singletons(pred)
     return {**metrics, "ari": adjusted_rand_score(t, p), "nmi": normalized_mutual_info_score(t, p),
-            "purity": purity(t, p)}
+            "purity": purity(t, p), "ari_all": adjusted_rand_score(truth, a),
+            "nmi_all": normalized_mutual_info_score(truth, a)}
 
 
 def hdbscan(Z: np.ndarray, params: dict) -> np.ndarray:
@@ -57,6 +69,10 @@ def kmeans(Z: np.ndarray, k_range: list[int], sample: int, seed: int) -> tuple[n
         if s > best:
             best, best_labels, best_k = s, labels, k
     return best_labels, best_k
+
+
+def kmeans_fixed(Z: np.ndarray, k: int, seed: int) -> np.ndarray:
+    return KMeans(n_clusters=k, n_init=10, random_state=seed).fit_predict(Z)
 
 
 def signatures(pred: np.ndarray, truth: np.ndarray, shap: np.ndarray, X: np.ndarray, benign_mean: np.ndarray,

@@ -1,0 +1,15 @@
+cluster,size,dominant_label,dominant_share,signature,seed
+0,17,Infiltration,1.0,"Fwd URG Flags up, Subflow Fwd Packets up, Bwd RST Flags up",1
+1,32,Infiltration,0.96875,"Down/Up Ratio up, Active Std up, Idle Std up",1
+2,45,Infiltration,1.0,"Bwd RST Flags up, Down/Up Ratio up, RST Flag Count up",1
+3,69,DDoS,0.8405797101449275,"Fwd Packet Length Mean down, Idle Mean up, SYN Flag Count up",1
+4,271,BruteForce,1.0,"Bwd RST Flags up, Down/Up Ratio up, SYN Flag Count up",1
+5,88,WebAttack,1.0,"Fwd Act Data Packets up, Bwd PSH Flags up, Fwd PSH Flags up",1
+6,16,Botnet,1.0,"Fwd Avg Packets/Bulk up, Down/Up Ratio up, Bwd Packet Length Mean down",1
+7,20,PortScan,0.95,"Fwd Packet Length Mean down, Fwd Packet Length Max down, Fwd Packets Length Total down",1
+8,297,DDoS,1.0,"Fwd Packet Length Mean down, Bwd Packet Length Mean up, Fwd Packets Length Total down",1
+9,226,BruteForce,0.9557522123893806,"Down/Up Ratio up, Fwd PSH Flags up, Bwd PSH Flags up",1
+10,249,Botnet,0.751004016064257,"SYN Flag Count up, Fwd Packet Length Min down, Bwd Packet Length Min down",1
+11,70,DoS,1.0,"Fwd RST Flags up, RST Flag Count up, Bwd Packet Length Mean up",1
+12,268,PortScan,1.0,"Fwd RST Flags up, Down/Up Ratio down, RST Flag Count up",1
+13,155,PortScan,0.535483870967742,"Bwd RST Flags up, Flow Packets/s up, Flow Duration down",1

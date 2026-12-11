@@ -1,0 +1,20 @@
+cluster,size,dominant_label,dominant_share,signature,seed
+0,16,DoS,0.25,"ct_dst_sport_ltm up, dur up, proto=ospf up",0
+1,25,False alarm,0.52,"is_ftp_login up, djit up, synack up",0
+2,25,Exploits,0.84,"service=ftp-data up, tcprtt up, ackdat up",0
+3,56,Exploits,0.5,"ct_dst_sport_ltm up, proto=__other__ up, dload down",0
+4,33,False alarm,1.0,"ct_dst_sport_ltm up, dur up, dwin down",0
+5,44,Exploits,0.5454545454545454,"service=__other__ up, dur up, dpkts up",0
+6,20,False alarm,1.0,"dload down, dwin down, state=req up",0
+7,48,False alarm,0.7083333333333334,"dwin down, sbytes down, swin down",0
+8,442,Generic,0.9796380090497737,"ct_dst_sport_ltm up, dload down, state=int up",0
+9,77,Fuzzers,0.5064935064935064,"dload down, state=int up, dwin down",0
+10,19,False alarm,1.0,"tcprtt up, ackdat up, synack up",0
+11,139,Exploits,0.5683453237410072,"service=smtp up, ackdat up, tcprtt up",0
+12,108,Fuzzers,0.6388888888888888,"ackdat up, tcprtt up, synack up",0
+13,652,Reconnaissance,0.2852760736196319,"ct_flw_http_mthd up, trans_depth up, response_body_len up",0
+14,18,False alarm,1.0,"ct_flw_http_mthd up, trans_depth up, response_body_len up",0
+15,17,Fuzzers,0.35294117647058826,"dur up, spkts up, sloss up",0
+16,30,Fuzzers,0.6,"ct_dst_sport_ltm up, dinpkt up, tcprtt up",0
+17,447,Reconnaissance,0.3624161073825503,"ackdat up, tcprtt up, dinpkt up",0
+18,103,Reconnaissance,0.3106796116504854,"ackdat up, tcprtt up, synack up",0

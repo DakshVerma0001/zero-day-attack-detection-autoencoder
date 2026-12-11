@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Family signatures of the largest SHAP-space clusters, CICIDS2017.}
+\label{tab:cicids2017_signatures}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Cluster & Alerts & Dominant class & Share & Family signature (top SHAP features) \\
+\midrule
+13 & 1,008 & DDoS & 50\\% & Bwd Avg Bytes/Bulk up, Fwd RST Flags up, Packet Length Mean up \\
+8 & 351 & Infiltration & 99\\% & Bwd RST Flags up, Flow Bytes/s down, Flow Packets/s up \\
+11 & 291 & BruteForce & 100\\% & Bwd RST Flags up, RST Flag Count up, ACK Flag Count up \\
+6 & 286 & PortScan & 99\\% & Fwd RST Flags up, Flow Bytes/s down, Fwd Packets Length Total down \\
+10 & 208 & BruteForce & 99\\% & Total Backward Packets up, Idle Mean down, ACK Flag Count up \\
+9 & 166 & PortScan & 93\\% & Bwd RST Flags up, Flow Bytes/s down, Flow Packets/s up \\
+1 & 90 & WebAttack & 100\\% & Total Fwd Packets up, ACK Flag Count up, Fwd Packets Length Total up \\
+5 & 66 & Botnet & 65\\% & Fwd Avg Packets/Bulk up, Fwd Avg Bytes/Bulk up, Packet Length Mean up \\
+0 & 46 & False alarm & 54\\% & Subflow Fwd Packets up, Fwd Avg Packets/Bulk up, Fwd Avg Bytes/Bulk up \\
+2 & 32 & Infiltration & 84\\% & Bwd Packets Length Total down, Bwd Packet Length Max down, Idle Mean up \\
+4 & 27 & Infiltration & 100\\% & Bwd Packets Length Total down, Bwd RST Flags up, Down/Up Ratio up \\
+7 & 25 & Infiltration & 100\\% & Bwd RST Flags up, Down/Up Ratio up, Flow Bytes/s down \\
+12 & 22 & False alarm & 73\\% & Idle Std up, Active Std up, Flow Duration up \\
+3 & 18 & PortScan & 100\\% & Fwd Packets Length Total down, Packet Length Mean down, Protocol=17 down \\
+\bottomrule
+\end{tabular}
+\end{table}

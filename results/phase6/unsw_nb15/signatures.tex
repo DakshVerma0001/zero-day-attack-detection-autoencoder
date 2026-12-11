@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{Family signatures of the largest SHAP-space clusters, UNSW-NB15.}
+\label{tab:unsw_nb15_signatures}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Cluster & Alerts & Dominant class & Share & Family signature (top SHAP features) \\
+\midrule
+13 & 652 & Reconnaissance & 29\\% & ct\_flw\_http\_mthd up, trans\_depth up, response\_body\_len up \\
+17 & 447 & Reconnaissance & 36\\% & ackdat up, tcprtt up, dinpkt up \\
+8 & 442 & Generic & 98\\% & ct\_dst\_sport\_ltm up, dload down, state=int up \\
+11 & 139 & Exploits & 57\\% & service=smtp up, ackdat up, tcprtt up \\
+12 & 108 & Fuzzers & 64\\% & ackdat up, tcprtt up, synack up \\
+18 & 103 & Reconnaissance & 31\\% & ackdat up, tcprtt up, synack up \\
+9 & 77 & Fuzzers & 51\\% & dload down, state=int up, dwin down \\
+3 & 56 & Exploits & 50\\% & ct\_dst\_sport\_ltm up, proto=\_\_other\_\_ up, dload down \\
+7 & 48 & False alarm & 71\\% & dwin down, sbytes down, swin down \\
+5 & 44 & Exploits & 55\\% & service=\_\_other\_\_ up, dur up, dpkts up \\
+4 & 33 & False alarm & 100\\% & ct\_dst\_sport\_ltm up, dur up, dwin down \\
+16 & 30 & Fuzzers & 60\\% & ct\_dst\_sport\_ltm up, dinpkt up, tcprtt up \\
+1 & 25 & False alarm & 52\\% & is\_ftp\_login up, djit up, synack up \\
+2 & 25 & Exploits & 84\\% & service=ftp-data up, tcprtt up, ackdat up \\
+6 & 20 & False alarm & 100\\% & dload down, dwin down, state=req up \\
+\bottomrule
+\end{tabular}
+\end{table}

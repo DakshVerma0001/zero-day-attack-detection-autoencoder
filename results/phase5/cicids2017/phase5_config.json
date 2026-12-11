@@ -10,5 +10,11 @@
   "random_draws": 10,
   "stability_flows": 100,
   "explainer_runs": 5,
-  "noise_std": 0.05
+  "noise_std": 0.05,
+  "references": [
+    "nearest_benign",
+    "benign_mean"
+  ],
+  "neighbours": 5,
+  "neighbour_pool": 50000
 }

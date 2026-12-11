@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Alert triage, UNSW-NB15: clusters against the hidden attack labels, mean\textpm{}std over seeds. Noise: share of alerts HDBSCAN leaves unclustered. Reduction: alerts per item to review (clusters plus unclustered alerts).}
+\label{tab:unsw_nb15_triage}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Method & Space & ARI & NMI & Purity & Clusters & Noise & Reduction \\
+\midrule
+HDBSCAN & AE latent & 0.295\textpm{}0.140 & 0.476\textpm{}0.047 & 0.701\textpm{}0.081 & 27.4\textpm{}3.4 & 0.499\textpm{}0.073 & 2.0\textpm{}0.3 \\
+HDBSCAN & Raw features & 0.249\textpm{}0.110 & 0.432\textpm{}0.040 & 0.655\textpm{}0.046 & 34.2\textpm{}4.8 & 0.303\textpm{}0.085 & 3.5\textpm{}1.3 \\
+HDBSCAN & Recon. errors & 0.334\textpm{}0.026 & 0.500\textpm{}0.022 & 0.718\textpm{}0.047 & 19.4\textpm{}3.2 & 0.625\textpm{}0.026 & 1.6\textpm{}0.1 \\
+HDBSCAN & SHAP explanations & 0.288\textpm{}0.029 & 0.380\textpm{}0.017 & 0.552\textpm{}0.033 & 20.4\textpm{}2.6 & 0.283\textpm{}0.049 & 3.6\textpm{}0.7 \\
+k-means & AE latent & 0.071\textpm{}0.005 & 0.180\textpm{}0.029 & 0.287\textpm{}0.003 & 2.0\textpm{}0.0 & 0.000\textpm{}0.000 & 1572.0\textpm{}17.1 \\
+k-means & Raw features & 0.080\textpm{}0.005 & 0.141\textpm{}0.013 & 0.289\textpm{}0.005 & 2.0\textpm{}0.0 & 0.000\textpm{}0.000 & 1572.0\textpm{}17.1 \\
+k-means & Recon. errors & 0.009\textpm{}0.018 & 0.037\textpm{}0.058 & 0.189\textpm{}0.040 & 2.0\textpm{}0.0 & 0.000\textpm{}0.000 & 1572.0\textpm{}17.1 \\
+k-means & SHAP explanations & 0.177\textpm{}0.026 & 0.280\textpm{}0.016 & 0.479\textpm{}0.022 & 19.2\textpm{}0.8 & 0.000\textpm{}0.000 & 164.0\textpm{}7.7 \\
+\bottomrule
+\end{tabular}
+\end{table}
