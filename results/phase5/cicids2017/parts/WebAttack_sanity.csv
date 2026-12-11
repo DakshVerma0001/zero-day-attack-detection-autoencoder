@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,Total Fwd Packets,0.6738779,3.853792,WebAttack,91
+2,ACK Flag Count,0.56307524,2.7271786,WebAttack,91
+3,Fwd Packets Length Total,0.49817505,3.2599277,WebAttack,91
+4,Total Backward Packets,0.48803827,3.1879933,WebAttack,91
+5,Fwd PSH Flags,0.48604164,4.9583697,WebAttack,91

@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Deletion fidelity, macro average over unseen classes, UNSW-NB15. Drop: share of the anomaly score removed by replacing the top-k features with benign means; Flip: share of alerts falling below the threshold.}
+\label{tab:unsw_nb15_fidelity}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Method & Drop@1 & Drop@3 & Drop@5 & Drop@10 & Flip@1 & Flip@3 & Flip@5 & Flip@10 \\
+\midrule
+SHAP & -0.341 & -0.473 & -0.623 & -0.794 & 0.005 & 0.017 & 0.029 & 0.0 \\
+LIME & -0.552 & -0.709 & -0.754 & -0.769 & 0.003 & 0.007 & 0.004 & 0.0 \\
+Recon. error & -0.047 & -0.072 & -0.251 & -0.543 & 0.203 & 0.203 & 0.104 & 0.004 \\
+Random & -0.151 & -0.363 & -0.509 & -0.712 & 0.014 & 0.008 & 0.002 & 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

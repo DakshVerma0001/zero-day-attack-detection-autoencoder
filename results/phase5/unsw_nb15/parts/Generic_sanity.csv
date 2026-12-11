@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,ct_dst_sport_ltm,2.3648074,7.364793,Generic,500
+2,dload,0.71054125,-2.47705,Generic,500
+3,state=int,0.5059799,0.8044008,Generic,500
+4,service=dns,0.39127862,0.71144617,Generic,500
+5,rate,0.37574616,1.7108511,Generic,500

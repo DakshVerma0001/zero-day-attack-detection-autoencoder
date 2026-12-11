@@ -14,8 +14,9 @@ few explainable families for SOC analysts.
 | 2. Baselines | done | done |
 | 3. Improved detector | done | done |
 | 4. Explanations | done | done |
-| 5. Explanation quality | code ready, not yet run | code ready, not yet run |
-| 6–8 | — | — |
+| 5. Explanation quality | done (fidelity rerun pending) | done (fidelity rerun pending) |
+| 6. Explain-then-Triage | code ready, not yet run | code ready, not yet run |
+| 7–8 | — | — |
 
 ## Repository layout
 
@@ -43,6 +44,7 @@ python scripts/run_phase3.py --dataset unsw_nb15    # detector sweep, resumable
 python scripts/run_phase3.py --dataset cicids2017
 python scripts/run_phase4.py --dataset unsw_nb15    # SHAP, LIME, per-feature error
 python scripts/run_phase5.py --dataset unsw_nb15    # fidelity, stability, agreement, sanity
+python scripts/run_phase6.py --dataset unsw_nb15    # alert triage by clustering explanations
 ```
 
 Raw data is read from `dataset/UNSW_NB15/` and `dataset/CICIDS2017_corrected/`. Set

@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,Total Backward Packets,1.5782117,6.1633863,Heartbleed,11
+2,ACK Flag Count,0.8204296,4.342047,Heartbleed,11
+3,Total Fwd Packets,0.6934747,6.507244,Heartbleed,11
+4,Packet Length Mean,0.5677887,2.3935483,Heartbleed,11
+5,Bwd Avg Bytes/Bulk,0.48736608,3.486607,Heartbleed,11

@@ -1,0 +1,4 @@
+pair,kendall_tau,top_jaccard,unseen_class,n_alerts
+SHAP vs LIME,0.19059282402952865,0.2847698412698413,Infiltration,500
+SHAP vs Recon. error,0.10853690593553367,0.2511111111111111,Infiltration,500
+LIME vs Recon. error,0.10328225054909003,0.1220952380952381,Infiltration,500

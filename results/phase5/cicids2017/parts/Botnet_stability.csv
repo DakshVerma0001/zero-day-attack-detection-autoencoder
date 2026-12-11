@@ -1,0 +1,10 @@
+method,kind,n,jaccard,unseen_class,n_alerts
+shap,detector_seeds,46,0.3897170462387854,Botnet,46
+lime,detector_seeds,46,0.4057884748102138,Botnet,46
+recon,detector_seeds,46,0.4346618357487923,Botnet,46
+shap,explainer_runs,46,0.9842650103519668,Botnet,46
+lime,explainer_runs,46,0.5984903381642512,Botnet,46
+recon,explainer_runs,46,1.0,Botnet,46
+shap,input_noise,46,0.9710144927536232,Botnet,46
+lime,input_noise,46,0.3595583160800552,Botnet,46
+recon,input_noise,46,0.9006211180124223,Botnet,46

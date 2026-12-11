@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Explanation quality, macro average over unseen classes, UNSW-NB15. Random deletion: Drop@5 = -0.509, Flip@5 = 0.002. J: top-5 Jaccard.}
+\label{tab:unsw_nb15_quality}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Drop@5 & Flip@5 & Seeds J & Reruns J & Noise J & Seconds \\
+\midrule
+SHAP & -0.623 & 0.029 & 0.521 & 0.775 & 0.702 & 0.029 \\
+LIME & -0.754 & 0.004 & 0.4 & 0.403 & 0.576 & 0.096 \\
+Recon. error & -0.251 & 0.104 & 0.4 & 1.0 & 0.774 & 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

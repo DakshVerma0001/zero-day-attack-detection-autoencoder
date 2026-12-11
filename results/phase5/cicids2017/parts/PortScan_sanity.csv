@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,Down/Up Ratio,0.06299153,-2.2186303,PortScan,500
+2,Fwd Packet Length Mean,0.024975352,-3.3501956,PortScan,500
+3,ICMP Type,0.01768678,0.33710134,PortScan,500
+4,ICMP Code,0.017437054,0.33697504,PortScan,500
+5,Flow Packets/s,0.017016387,1.089283,PortScan,500

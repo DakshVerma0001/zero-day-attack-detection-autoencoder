@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Top SHAP features per unseen class, CICIDS2017. (+)/(-): alerts have higher/lower values than benign traffic.}
+\label{tab:cicids2017_sanity}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Unseen class & \#1 & \#2 & \#3 & \#4 & \#5 \\
+\midrule
+Botnet & Fwd Avg Packets/Bulk (+) & Fwd Avg Bytes/Bulk (+) & Packet Length Mean (+) & Bwd Packet Length Mean (-) & Fwd Packet Length Min (-) \\
+BruteForce & Bwd RST Flags (+) & Bwd PSH Flags (+) & Flow Bytes/s (-) & Down/Up Ratio (+) & Fwd Act Data Packets (+) \\
+DDoS & Packet Length Mean (+) & Fwd RST Flags (+) & Bwd Avg Bytes/Bulk (+) & Bwd Packet Length Max (+) & Idle Mean (+) \\
+DoS & Bwd Avg Bytes/Bulk (+) & Fwd RST Flags (+) & RST Flag Count (+) & Packet Length Mean (+) & Bwd Avg Bulk Rate (+) \\
+Heartbleed & Total Backward Packets (+) & ACK Flag Count (+) & Total Fwd Packets (+) & Packet Length Mean (+) & Bwd Avg Bytes/Bulk (+) \\
+Infiltration & Down/Up Ratio (+) & Bwd RST Flags (+) & Subflow Fwd Packets (+) & Fwd URG Flags (+) & SYN Flag Count (+) \\
+PortScan & Down/Up Ratio (-) & Fwd Packet Length Mean (-) & ICMP Type (+) & ICMP Code (+) & Flow Packets/s (+) \\
+WebAttack & Total Fwd Packets (+) & ACK Flag Count (+) & Fwd Packets Length Total (+) & Total Backward Packets (+) & Fwd PSH Flags (+) \\
+\bottomrule
+\end{tabular}
+\end{table}

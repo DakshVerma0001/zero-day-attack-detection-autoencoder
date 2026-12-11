@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,Down/Up Ratio,0.07439006,1.2337191,Infiltration,500
+2,Bwd RST Flags,0.07260501,2.649373,Infiltration,500
+3,Subflow Fwd Packets,0.06374086,1.7971958,Infiltration,500
+4,Fwd URG Flags,0.05438864,0.6201081,Infiltration,500
+5,SYN Flag Count,0.05006438,1.7351515,Infiltration,500

@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,ct_flw_http_mthd,0.7714171,0.7795694,Reconnaissance,500
+2,trans_depth,0.6053919,0.85911095,Reconnaissance,500
+3,ackdat,0.549728,0.76748025,Reconnaissance,500
+4,dinpkt,0.38902396,1.078746,Reconnaissance,500
+5,tcprtt,0.3718181,0.5744644,Reconnaissance,500

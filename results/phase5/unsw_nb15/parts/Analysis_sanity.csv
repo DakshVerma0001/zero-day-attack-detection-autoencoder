@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,ackdat,1.0813282,1.519968,Analysis,33
+2,tcprtt,1.0444311,1.5216554,Analysis,33
+3,synack,0.77816296,1.2648522,Analysis,33
+4,dinpkt,0.46700507,1.6422355,Analysis,33
+5,dur,0.35697973,0.48306218,Analysis,33

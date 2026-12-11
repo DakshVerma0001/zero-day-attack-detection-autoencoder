@@ -1,0 +1,10 @@
+method,kind,n,jaccard,unseen_class,n_alerts
+shap,detector_seeds,100,0.34182539682539687,PortScan,500
+lime,detector_seeds,100,0.3887261904761905,PortScan,500
+recon,detector_seeds,100,0.3896984126984127,PortScan,500
+shap,explainer_runs,100,0.6825436507936509,PortScan,500
+lime,explainer_runs,100,0.7489047619047622,PortScan,500
+recon,explainer_runs,100,1.0,PortScan,500
+shap,input_noise,100,0.820952380952381,PortScan,500
+lime,input_noise,100,0.11238095238095237,PortScan,500
+recon,input_noise,100,0.9085714285714285,PortScan,500

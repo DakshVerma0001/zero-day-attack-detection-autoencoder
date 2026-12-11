@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,ackdat,0.65938157,0.49792308,Shellcode,81
+2,sbytes,0.53746855,-0.54232174,Shellcode,81
+3,tcprtt,0.5017625,0.31713316,Shellcode,81
+4,dinpkt,0.4294612,0.6553017,Shellcode,81
+5,dload,0.32885703,-1.1771612,Shellcode,81

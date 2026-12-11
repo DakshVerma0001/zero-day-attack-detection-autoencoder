@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,Fwd Avg Packets/Bulk,1.9420478,7.512769,Botnet,46
+2,Fwd Avg Bytes/Bulk,1.276921,8.061536,Botnet,46
+3,Packet Length Mean,0.7907867,2.2127995,Botnet,46
+4,Bwd Packet Length Mean,0.644942,-2.291784,Botnet,46
+5,Fwd Packet Length Min,0.52469736,-1.2229614,Botnet,46

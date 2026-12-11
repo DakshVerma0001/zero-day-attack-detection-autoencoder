@@ -1,0 +1,11 @@
+{
+  "threshold_percentile": 95,
+  "alerts_per_class": 500,
+  "include_false_alarms": true,
+  "pca_components": 20,
+  "hdbscan": {"min_cluster_size": 15, "min_samples": 5},
+  "kmeans_k": [2, 20],
+  "silhouette_sample": 2000,
+  "signature_features": 3,
+  "tsne_points": 4000
+}

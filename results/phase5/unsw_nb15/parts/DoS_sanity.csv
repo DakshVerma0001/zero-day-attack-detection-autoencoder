@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,ct_flw_http_mthd,0.63323146,0.70151275,DoS,500
+2,trans_depth,0.47478434,0.76966345,DoS,500
+3,ackdat,0.4387551,0.82420987,DoS,500
+4,tcprtt,0.33783546,0.7138921,DoS,500
+5,dur,0.30011603,0.7475169,DoS,500

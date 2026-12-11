@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,ct_flw_http_mthd,1.6732296,1.9704726,Worms,35
+2,trans_depth,1.0724378,2.1488254,Worms,35
+3,response_body_len,0.3515853,0.46934107,Worms,35
+4,ackdat,0.31718782,1.0984188,Worms,35
+5,tcprtt,0.2611909,1.1261475,Worms,35

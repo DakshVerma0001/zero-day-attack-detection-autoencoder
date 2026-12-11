@@ -1,0 +1,10 @@
+method,kind,n,jaccard,unseen_class,n_alerts
+shap,detector_seeds,11,0.39751082251082254,Heartbleed,11
+lime,detector_seeds,11,0.4050865800865801,Heartbleed,11
+recon,detector_seeds,11,0.4187590187590188,Heartbleed,11
+shap,explainer_runs,11,0.8774891774891774,Heartbleed,11
+lime,explainer_runs,11,0.8363636363636363,Heartbleed,11
+recon,explainer_runs,11,1.0,Heartbleed,11
+shap,input_noise,11,0.8268398268398268,Heartbleed,11
+lime,input_noise,11,0.5097402597402598,Heartbleed,11
+recon,input_noise,11,0.787878787878788,Heartbleed,11

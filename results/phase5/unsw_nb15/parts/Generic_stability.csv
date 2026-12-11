@@ -1,0 +1,10 @@
+method,kind,n,jaccard,unseen_class,n_alerts
+shap,detector_seeds,100,0.5716349206349207,Generic,500
+lime,detector_seeds,100,0.5546785714285716,Generic,500
+recon,detector_seeds,100,0.39128174603174604,Generic,500
+shap,explainer_runs,100,0.7857619047619049,Generic,500
+lime,explainer_runs,100,0.5723452380952381,Generic,500
+recon,explainer_runs,100,1.0,Generic,500
+shap,input_noise,100,0.791904761904762,Generic,500
+lime,input_noise,100,0.7514285714285716,Generic,500
+recon,input_noise,100,0.8085714285714287,Generic,500

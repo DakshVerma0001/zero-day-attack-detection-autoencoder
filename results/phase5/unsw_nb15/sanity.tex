@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Top SHAP features per unseen class, UNSW-NB15. (+)/(-): alerts have higher/lower values than benign traffic.}
+\label{tab:unsw_nb15_sanity}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Unseen class & \#1 & \#2 & \#3 & \#4 & \#5 \\
+\midrule
+Analysis & ackdat (+) & tcprtt (+) & synack (+) & dinpkt (+) & dur (+) \\
+Backdoor & sbytes (-) & ackdat (+) & tcprtt (+) & trans\_depth (+) & dinpkt (+) \\
+DoS & ct\_flw\_http\_mthd (+) & trans\_depth (+) & ackdat (+) & tcprtt (+) & dur (+) \\
+Exploits & ct\_flw\_http\_mthd (+) & ackdat (+) & trans\_depth (+) & tcprtt (+) & dur (+) \\
+Fuzzers & tcprtt (+) & ackdat (+) & synack (+) & dur (+) & dinpkt (+) \\
+Generic & ct\_dst\_sport\_ltm (+) & dload (-) & state=int (+) & service=dns (+) & rate (+) \\
+Reconnaissance & ct\_flw\_http\_mthd (+) & trans\_depth (+) & ackdat (+) & dinpkt (+) & tcprtt (+) \\
+Shellcode & ackdat (+) & sbytes (-) & tcprtt (+) & dinpkt (+) & dload (-) \\
+Worms & ct\_flw\_http\_mthd (+) & trans\_depth (+) & response\_body\_len (+) & ackdat (+) & tcprtt (+) \\
+\bottomrule
+\end{tabular}
+\end{table}

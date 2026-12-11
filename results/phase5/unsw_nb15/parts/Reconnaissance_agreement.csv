@@ -1,0 +1,4 @@
+pair,kendall_tau,top_jaccard,unseen_class,n_alerts
+SHAP vs LIME,0.15911552759371708,0.16143650793650796,Reconnaissance,500
+SHAP vs Recon. error,0.18600296339434907,0.14862698412698414,Reconnaissance,500
+LIME vs Recon. error,0.26565847931620945,0.10038095238095239,Reconnaissance,500

@@ -1,0 +1,14 @@
+{
+  "top_k": 5,
+  "max_k": 20,
+  "report_k": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "random_draws": 10,
+  "stability_flows": 100,
+  "explainer_runs": 5,
+  "noise_std": 0.05
+}

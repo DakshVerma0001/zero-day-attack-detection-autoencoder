@@ -1,0 +1,4 @@
+pair,kendall_tau,top_jaccard,unseen_class,n_alerts
+SHAP vs LIME,0.2893869596033046,0.32530961102389666,WebAttack,91
+SHAP vs Recon. error,0.11743705536990874,0.044261294261294264,WebAttack,91
+LIME vs Recon. error,0.06658890797730262,0.001221001221001221,WebAttack,91

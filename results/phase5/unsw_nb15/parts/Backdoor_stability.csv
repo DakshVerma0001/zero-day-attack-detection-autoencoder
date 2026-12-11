@@ -1,0 +1,10 @@
+method,kind,n,jaccard,unseen_class,n_alerts
+shap,detector_seeds,39,0.5172364672364671,Backdoor,39
+lime,detector_seeds,39,0.3828856328856328,Backdoor,39
+recon,detector_seeds,39,0.3862840862840863,Backdoor,39
+shap,explainer_runs,39,0.8117521367521368,Backdoor,39
+lime,explainer_runs,39,0.3984330484330484,Backdoor,39
+recon,explainer_runs,39,1.0,Backdoor,39
+shap,input_noise,39,0.7081807081807081,Backdoor,39
+lime,input_noise,39,0.616096866096866,Backdoor,39
+recon,input_noise,39,0.8061660561660562,Backdoor,39

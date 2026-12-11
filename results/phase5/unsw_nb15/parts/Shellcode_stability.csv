@@ -1,0 +1,10 @@
+method,kind,n,jaccard,unseen_class,n_alerts
+shap,detector_seeds,81,0.44271017048794825,Shellcode,81
+lime,detector_seeds,81,0.43850676072898304,Shellcode,81
+recon,detector_seeds,81,0.3374240642759161,Shellcode,81
+shap,explainer_runs,81,0.7666078777189889,Shellcode,81
+lime,explainer_runs,81,0.44083382324123066,Shellcode,81
+recon,explainer_runs,81,1.0,Shellcode,81
+shap,input_noise,81,0.6213991769547326,Shellcode,81
+lime,input_noise,81,0.5362531844013325,Shellcode,81
+recon,input_noise,81,0.7535273368606703,Shellcode,81

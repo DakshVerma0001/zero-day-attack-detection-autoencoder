@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,tcprtt,0.49934474,0.84780836,Fuzzers,500
+2,ackdat,0.49902996,0.7818431,Fuzzers,500
+3,synack,0.41851243,0.7617154,Fuzzers,500
+4,dur,0.28845423,0.5242756,Fuzzers,500
+5,dinpkt,0.24738185,0.90821654,Fuzzers,500

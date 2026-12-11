@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,Bwd RST Flags,3.6218102,7.1863513,BruteForce,500
+2,Bwd PSH Flags,0.3205602,1.7918063,BruteForce,500
+3,Flow Bytes/s,0.29155937,-1.2098519,BruteForce,500
+4,Down/Up Ratio,0.28818938,2.2833533,BruteForce,500
+5,Fwd Act Data Packets,0.15522236,1.4785675,BruteForce,500

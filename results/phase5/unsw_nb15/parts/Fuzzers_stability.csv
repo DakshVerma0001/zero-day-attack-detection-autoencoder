@@ -1,0 +1,10 @@
+method,kind,n,jaccard,unseen_class,n_alerts
+shap,detector_seeds,100,0.5459563492063492,Fuzzers,500
+lime,detector_seeds,100,0.45024603174603184,Fuzzers,500
+recon,detector_seeds,100,0.46304365079365073,Fuzzers,500
+shap,explainer_runs,100,0.789813492063492,Fuzzers,500
+lime,explainer_runs,100,0.44877777777777783,Fuzzers,500
+recon,explainer_runs,100,1.0,Fuzzers,500
+shap,input_noise,100,0.6426587301587301,Fuzzers,500
+lime,input_noise,100,0.606904761904762,Fuzzers,500
+recon,input_noise,100,0.7658333333333335,Fuzzers,500

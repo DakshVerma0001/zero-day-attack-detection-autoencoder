@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,Bwd Avg Bytes/Bulk,0.97484165,1.5753834,DoS,500
+2,Fwd RST Flags,0.48370814,3.1524403,DoS,500
+3,RST Flag Count,0.4503454,2.726459,DoS,500
+4,Packet Length Mean,0.42022222,1.7764366,DoS,500
+5,Bwd Avg Bulk Rate,0.3536834,1.9917424,DoS,500

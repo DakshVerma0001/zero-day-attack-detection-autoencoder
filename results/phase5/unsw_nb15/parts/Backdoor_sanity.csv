@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,sbytes,0.737247,-0.4429583,Backdoor,39
+2,ackdat,0.60482514,0.6155368,Backdoor,39
+3,tcprtt,0.43098283,0.44631854,Backdoor,39
+4,trans_depth,0.4219844,0.28516787,Backdoor,39
+5,dinpkt,0.3091071,0.65936685,Backdoor,39

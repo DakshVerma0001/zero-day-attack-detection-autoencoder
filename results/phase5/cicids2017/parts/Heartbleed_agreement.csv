@@ -1,0 +1,4 @@
+pair,kendall_tau,top_jaccard,unseen_class,n_alerts
+SHAP vs LIME,0.2934003496585753,0.4231601731601732,Heartbleed,11
+SHAP vs Recon. error,0.2163263790156978,0.0101010101010101,Heartbleed,11
+LIME vs Recon. error,0.16823470493254342,0.0101010101010101,Heartbleed,11

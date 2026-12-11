@@ -1,0 +1,6 @@
+rank,feature,mean_shap,value_vs_benign,unseen_class,n_alerts
+1,Packet Length Mean,0.9109599,1.8965316,DDoS,500
+2,Fwd RST Flags,0.5041481,2.3491936,DDoS,500
+3,Bwd Avg Bytes/Bulk,0.3878343,0.30247423,DDoS,500
+4,Bwd Packet Length Max,0.3701779,2.0094097,DDoS,500
+5,Idle Mean,0.36317226,0.6978836,DDoS,500

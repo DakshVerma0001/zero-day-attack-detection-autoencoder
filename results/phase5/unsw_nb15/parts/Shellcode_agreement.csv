@@ -1,0 +1,4 @@
+pair,kendall_tau,top_jaccard,unseen_class,n_alerts
+SHAP vs LIME,0.1637444639231941,0.13315696649029984,Shellcode,81
+SHAP vs Recon. error,0.15970397381555643,0.10425240054869685,Shellcode,81
+LIME vs Recon. error,0.2855930617380745,0.07627865961199295,Shellcode,81
