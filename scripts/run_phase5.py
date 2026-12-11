@@ -6,7 +6,7 @@
   the benign mean is also reported: it creates value combinations no benign flow has (fractional
   one-hot columns, means of near-binary features), which the detector itself flags as anomalous.
 * Insertion: the reverse test. Start from each alert's nearest benign flows, put back the alert's
-  top-k values and measure the share of the alert's score recovered. Partial replacement breaks
+  top-k values and measure the share of the alerts' score gap to those flows that is recovered (ratio of means over alerts). Partial replacement breaks
   feature correlations in both tests, so each method is read against random features.
 * Stability: top-k overlap (Jaccard) across the five detector seeds, across explainer reruns on one
   detector, and under small Gaussian noise on the numeric features.
@@ -75,9 +75,9 @@ def insertion(f, X, z, starts, threshold, p5, rng) -> pd.DataFrame:
             for start in starts:
                 origin = f.predict(start)
                 scores = deletion_scores(f, start, r, X, ks)
-                rise.append((scores - origin[:, None]) / np.maximum(target - origin, 1e-9)[:, None])
+                rise.append((scores - origin[:, None]).mean(axis=0) / (target - origin).mean())
                 above.append(scores > threshold)
-        rise, above = np.mean(rise, axis=(0, 1)), np.mean(above, axis=(0, 1))
+        rise, above = np.mean(rise, axis=0), np.mean(above, axis=(0, 1))
         rows += [{"reference": "nearest_benign", "method": method, "k": int(k), "score_rise": a, "alert_rate": b}
                  for k, a, b in zip(ks, rise, above)]
     return pd.DataFrame(rows)
